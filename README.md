@@ -218,7 +218,7 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
 - **editorconfig**
   - [editorconfig-vscode](https://github.com/editorconfig/editorconfig-vscode/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **electric-sql**
-  - [electric-pglite](https://github.com/electric-sql/electric-pglite/pulls?q=is%3Apr+author%3Anoritaka1166)
+  - [pglite](https://github.com/electric-sql/pglite/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **express-validator**
   - [express-validator](https://github.com/express-validator/express-validator/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **expressjs**
