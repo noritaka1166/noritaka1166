@@ -183,11 +183,21 @@ def collect(api, author, year, as_of):
     return rows, summary, report
 
 
+def safe_csv_cell(value):
+    # Use a visible prefix because spreadsheets can discard leading apostrophes.
+    if isinstance(value, str) and re.match(
+        r"[\s\ufeff\u200b]*[=+@＝＋－＠\t\r\n-]", value
+    ):
+        return "[text] " + value
+    return value
+
+
 def csv_bytes(rows, columns):
     buffer = io.StringIO(newline="")
     writer = csv.DictWriter(buffer, fieldnames=columns, lineterminator="\r\n")
     writer.writeheader()
-    writer.writerows(rows)
+    for row in rows:
+        writer.writerow({key: safe_csv_cell(value) for key, value in row.items()})
     encoded = buffer.getvalue().encode("utf-8-sig")
     parsed = list(csv.DictReader(io.StringIO(encoded.decode("utf-8-sig"))))
     if len(parsed) != len(rows):
