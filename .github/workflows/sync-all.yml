@@ -16,24 +16,44 @@ jobs:
         env:
           # ここで作成したPATを使用することで、全リポジトリへのアクセス権を得る
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        shell: bash
         run: |
-          echo "🔍 フォークしたリポジトリ一覧を取得中..."
-          
-          # 自分のフォークリポジトリを最大1000件取得
-          # --source: 自分自身のリポジトリのみを対象にするフィルタ
-          REPOS=$(gh repo list --fork --limit 1000 --json nameWithOwner -q '.[].nameWithOwner')
-          
-          if [ -z "$REPOS" ]; then
-            echo "⚠️ 同期対象のリポジトリが見つかりませんでした。"
+          echo "## フォーク同期" >> "$GITHUB_STEP_SUMMARY"
+          if ! repos=$(gh repo list --fork --limit 1000 --json nameWithOwner,visibility \
+            --jq '.[] | [.nameWithOwner, .visibility] | @tsv' 2>/dev/null); then
+            echo "::error::フォーク一覧の取得に失敗しました。GH_TOKEN の権限や有効期限、GitHub の稼働状況を確認してください。"
+            echo "一覧の取得に失敗したため、同期を開始できませんでした。" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+          if [[ -z "$repos" ]]; then
+            echo "同期対象はありませんでした。" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          
-          for REPO in $REPOS; do
-            echo "🔄 Syncing: $REPO ..."
-            
-            # 同期実行
-            # 失敗しても止まらないように '|| true' をつける（ログには残る）
-            gh repo sync "$REPO" || echo "❌ $REPO の同期に失敗しました（コンフリクト等の可能性）"
-          done
-          
-          echo "🎉 完了しました"
+
+          succeeded=0
+          failed=0
+          hidden_failed=0
+          while IFS=$'\t' read -r repo visibility; do
+            # 公開ログに非公開フォークの名前やエラー内容を出さない。
+            if gh repo sync "$repo" >/dev/null 2>&1; then
+              ((succeeded += 1))
+            else
+              ((failed += 1))
+              if [[ "$visibility" == "PUBLIC" ]]; then
+                echo "::error::$repo の同期に失敗しました。"
+                printf -- '- 同期失敗: `%s`\n' "$repo" >> "$GITHUB_STEP_SUMMARY"
+              else
+                ((hidden_failed += 1))
+              fi
+            fi
+          done <<< "$repos"
+
+          if (( hidden_failed > 0 )); then
+            echo "::error::公開以外のフォーク $hidden_failed 件の同期に失敗しました。"
+            echo "- 同期失敗（名前非表示）: $hidden_failed 件" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "成功 $succeeded 件 / 失敗 $failed 件" >> "$GITHUB_STEP_SUMMARY"
+          if (( failed > 0 )); then
+            exit 1
+          fi
