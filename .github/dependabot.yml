@@ -8,3 +8,15 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+  - package-ecosystem: "gomod"
+    directory: "/tools/actionlint"
+    # Go records tool dependencies as indirect in go.mod.
+    allow:
+      - dependency-name: "github.com/rhysd/actionlint"
+        dependency-type: "all"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/tools/zizmor"
+    schedule:
+      interval: "daily"

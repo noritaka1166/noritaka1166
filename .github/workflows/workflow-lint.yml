@@ -3,49 +3,43 @@ name: Workflow checks
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/**']
+    paths: ['.github/workflows/**', 'tools/actionlint/**', 'tools/zizmor/**']
   pull_request:
-    paths: ['.github/workflows/**']
+    paths: ['.github/workflows/**', 'tools/actionlint/**', 'tools/zizmor/**']
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  lint:
-    name: ${{ matrix.tool }}
+  actionlint:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - tool: actionlint
-            url: https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
-            sha256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
-          - tool: zizmor
-            url: https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz
-            sha256: 3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-
-      - name: Download and verify tool
-        working-directory: ${{ runner.temp }}
-        env:
-          URL: ${{ matrix.url }}
-          SHA256: ${{ matrix.sha256 }}
-          TOOL: ${{ matrix.tool }}
-        run: |
-          curl -fsSL --retry 3 "$URL" -o tool.tar.gz
-          echo "$SHA256  tool.tar.gz" | sha256sum --check
-          tar -xzf tool.tar.gz "$TOOL"
-
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.27.x'
+          cache-dependency-path: tools/actionlint/go.sum
+      - name: Build actionlint
+        working-directory: tools/actionlint
+        run: go build -mod=readonly -o "$RUNNER_TEMP/actionlint" github.com/rhysd/actionlint/cmd/actionlint
       - name: Check workflow syntax
-        if: matrix.tool == 'actionlint'
         run: '"$RUNNER_TEMP/actionlint"'
 
+  zizmor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Install zizmor
+        run: 'python -m pip install --require-hashes --only-binary=:all: -r tools/zizmor/requirements.txt'
       - name: Audit workflow security
-        if: matrix.tool == 'zizmor'
-        run: '"$RUNNER_TEMP/zizmor" --offline --strict-collection .github/workflows'
+        run: zizmor --offline --strict-collection .github/workflows
