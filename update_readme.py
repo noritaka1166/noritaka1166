@@ -103,4 +103,6 @@ if __name__ == "__main__":
     if not GITHUB_TOKEN:
         raise EnvironmentError("GH_TOKEN is not set in environment variables")
     repos = fetch_all_contributed_repos_via_search()
+    if not repos:
+        raise RuntimeError("No public contributions found. Refusing to overwrite README.md.")
     update_readme(repos)
