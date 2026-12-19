@@ -32,7 +32,8 @@
 
 <p align="center">
   <a href="#about-me">About</a> &nbsp; / &nbsp;
-  <a href="#vs-code-extensions">Extensions</a> &nbsp; / &nbsp;
+  <a href="#vs-code-extensions">VS Code</a> &nbsp; / &nbsp;
+  <a href="#chrome-extensions">Chrome</a> &nbsp; / &nbsp;
   <a href="#tech-stack">Stack</a> &nbsp; / &nbsp;
   <a href="#oss-contributions">Open source</a>
 </p>
@@ -87,6 +88,13 @@ Small tools for everyday development and mobile testing.
     </td>
   </tr>
 </table>
+
+## Chrome Extensions
+
+**KiriTori** — Capture and edit screenshots locally in Chrome without uploading page content.
+
+<a href="https://chromewebstore.google.com/detail/kiritori-%E2%80%94-screenshot-ann/aiibdpdkfncgjcmimiedhcchdpgpfcgb">Chrome Web Store ↗</a> &nbsp; · &nbsp;
+<a href="https://github.com/noritaka1166/kiritori">Source ↗</a>
 
 ## Tech Stack
 
