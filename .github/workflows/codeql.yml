@@ -6,7 +6,7 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    - cron: '37 21 * * 0' # 毎週月曜 06:37 JST
+    - cron: '37 21 * * *' # 毎日 06:37 JST
   workflow_dispatch:
 
 permissions: {}
