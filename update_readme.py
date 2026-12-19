@@ -9,7 +9,7 @@ README_PATH = "README.md"
 MARKER_START = "<!-- CONTRIBUTIONS:START -->"
 MARKER_END = "<!-- CONTRIBUTIONS:END -->"
 
-SEARCH_QUERY = f"is:pr is:merged author:{USERNAME}"
+SEARCH_QUERY = f"is:pr is:merged is:public author:{USERNAME}"
 
 def fetch_all_contributed_repos_via_search():
     repos = set()
@@ -27,6 +27,7 @@ def fetch_all_contributed_repos_via_search():
             nodes {
               ... on PullRequest {
                 repository {
+                  visibility
                   nameWithOwner
                   owner {
                     login
@@ -56,6 +57,8 @@ def fetch_all_contributed_repos_via_search():
 
         for pr in data["data"]["search"]["nodes"]:
             repo = pr["repository"]
+            if not repo or repo.get("visibility") != "PUBLIC":
+                continue
             owner_login = repo["owner"]["login"]
             full_name = repo["nameWithOwner"]
 
