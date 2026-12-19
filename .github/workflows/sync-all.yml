@@ -5,9 +5,12 @@ on:
     - cron: "0 0 * * *" # 毎日深夜0時に実行
   workflow_dispatch:    # 手動実行ボタン
 
+permissions: {}
+
 jobs:
   sync-forks:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: Sync all forked repositories
         env:

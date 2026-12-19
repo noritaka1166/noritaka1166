@@ -5,12 +5,14 @@ on:
     - cron: '0 0 * * *' # 毎日0時
   workflow_dispatch:
 
-permissions:
-  contents: write  # ←これを必ず追加！
+permissions: {}
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
