@@ -2,8 +2,11 @@ import os
 import sys
 import time
 from collections import defaultdict
+from datetime import datetime
 
 import requests
+
+from scripts.collect_external_oss_prs import JST, current_fy, fiscal_bounds, timestamp
 
 # 設定
 GITHUB_TOKEN = os.getenv("GH_TOKEN")
@@ -12,7 +15,9 @@ README_PATH = "README.md"
 MARKER_START = "<!-- CONTRIBUTIONS:START -->"
 MARKER_END = "<!-- CONTRIBUTIONS:END -->"
 
-SEARCH_QUERY = f"is:pr is:merged is:public author:{USERNAME}"
+IMPACT_START = "<!-- IMPACT:START -->"
+IMPACT_END = "<!-- IMPACT:END -->"
+SEARCH_QUERY = f"is:pr is:merged is:public author:{USERNAME} -user:{USERNAME}"
 MAX_ATTEMPTS = 4
 
 
@@ -63,8 +68,8 @@ def fetch_search_page(query, variables):
         time.sleep(delay)
 
 
-def fetch_all_contributed_repos_via_search():
-    repos = set()
+def fetch_contributions():
+    contributions = {}
     has_next_page = True
     after = None
 
@@ -72,12 +77,15 @@ def fetch_all_contributed_repos_via_search():
         query = """
         query ($query: String!, $after: String) {
           search(query: $query, type: ISSUE, first: 100, after: $after) {
+            issueCount
             pageInfo {
               endCursor
               hasNextPage
             }
             nodes {
               ... on PullRequest {
+                id
+                mergedAt
                 repository {
                   visibility
                   nameWithOwner
@@ -98,24 +106,54 @@ def fetch_all_contributed_repos_via_search():
         if "errors" in data:
             raise Exception(data["errors"])
 
-        for pr in data["data"]["search"]["nodes"]:
+        search = data["data"]["search"]
+        if search["issueCount"] > 1000:
+            raise RuntimeError("GitHub search limit exceeded. Refusing to publish partial totals.")
+        for pr in search["nodes"]:
             repo = pr["repository"]
             if not repo or repo.get("visibility") != "PUBLIC":
                 continue
             owner_login = repo["owner"]["login"]
             full_name = repo["nameWithOwner"]
 
-            if owner_login != USERNAME:
-                repos.add(full_name)
+            if owner_login.casefold() != USERNAME.casefold():
+                contributions[pr["id"]] = (full_name, timestamp(pr["mergedAt"]))
 
-        page_info = data["data"]["search"]["pageInfo"]
+        page_info = search["pageInfo"]
         after = page_info["endCursor"]
         has_next_page = page_info["hasNextPage"]
 
-    return sorted(repos)
+    return list(contributions.values())
 
 
-def update_readme(repos):
+def render_impact(contributions, now):
+    year = current_fy(now)
+    start, end = fiscal_bounds(year)
+    annual = [(repo, date) for repo, date in contributions if start <= date < end]
+
+    def row(label, entries):
+        repos = {repo for repo, _ in entries}
+        owners = {repo.split("/")[0] for repo in repos}
+        return f"| {label} | **{len(entries):,}** | {len(repos):,} | {len(owners):,} |"
+
+    return "\n".join(
+        [
+            IMPACT_START,
+            "",
+            "| Period | Merged PRs | Repositories | Owners |",
+            "| :--- | ---: | ---: | ---: |",
+            row("All time", contributions),
+            row(f"FY {year}", annual),
+            "",
+            "<sub>Public repositories owned by others · FY starts April 1 (JST)</sub>",
+            "",
+            IMPACT_END,
+        ]
+    )
+
+
+def update_readme(contributions):
+    repos = {repo for repo, _ in contributions}
     grouped = defaultdict(list)
     for full_name in repos:
         owner, name = full_name.split("/")
@@ -140,6 +178,11 @@ def update_readme(repos):
     else:
         updated = content + "\n" + new_section + "\n"
 
+    if IMPACT_START in updated:
+        before, rest = updated.split(IMPACT_START)
+        _, after = rest.split(IMPACT_END)
+        updated = before + render_impact(contributions, datetime.now(JST)) + after
+
     with open(README_PATH, "w", encoding="utf-8") as f:
         f.write(updated)
 
@@ -147,7 +190,7 @@ def update_readme(repos):
 if __name__ == "__main__":
     if not GITHUB_TOKEN:
         raise EnvironmentError("GH_TOKEN is not set in environment variables")
-    repos = fetch_all_contributed_repos_via_search()
-    if not repos:
+    entries = fetch_contributions()
+    if not entries:
         raise RuntimeError("No public contributions found. Refusing to overwrite README.md.")
-    update_readme(repos)
+    update_readme(entries)

@@ -10,7 +10,11 @@ def page(repos, cursor=None):
     return {
         "data": {
             "search": {
-                "nodes": [{"repository": repo} for repo in repos],
+                "issueCount": len(repos),
+                "nodes": [
+                    {"repository": repo, "id": str(i), "mergedAt": "2026-04-01T00:00:00Z"}
+                    for i, repo in enumerate(repos)
+                ],
                 "pageInfo": {"hasNextPage": cursor is not None, "endCursor": cursor},
             }
         }
@@ -33,20 +37,46 @@ class ReadmeTests(unittest.TestCase):
             ),
             page([public, {**public, "nameWithOwner": "org/app"}]),
         ]
-        self.assertEqual(readme.fetch_all_contributed_repos_via_search(), ["org/app", "org/lib"])
+        self.assertEqual(
+            sorted(repo for repo, _ in readme.fetch_contributions()), ["org/app", "org/lib"]
+        )
         self.assertIn("is:public", fetch.call_args.args[1]["query"])
         self.assertEqual(fetch.call_args.args[1]["after"], "next")
+
+    @patch("update_readme.fetch_search_page")
+    def test_reject_truncated_search(self, fetch):
+        response = page([])
+        response["data"]["search"]["issueCount"] = 1001
+        fetch.return_value = response
+        with self.assertRaisesRegex(RuntimeError, "search limit"):
+            readme.fetch_contributions()
+
+    def test_dashboard_counts_at_jst_boundary(self):
+        now = readme.timestamp("2026-04-01T12:00:00Z")
+        entries = [
+            ("old/lib", readme.timestamp("2026-03-31T14:59:59Z")),
+            ("org/lib", readme.timestamp("2026-03-31T15:00:00Z")),
+            ("org/lib", now),
+            ("org/app", now),
+        ]
+        result = readme.render_impact(entries, now)
+        self.assertIn("| All time | **4** | 3 | 2 |", result)
+        self.assertIn("| FY 2026 | **3** | 2 | 1 |", result)
 
     def test_replace_only_generated_section_and_repeat(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "README.md"
-            path.write_text(f"before\n{readme.MARKER_START}\nold\n{readme.MARKER_END}\nafter\n")
+            path.write_text(
+                f"{readme.IMPACT_START}\nstale\n{readme.IMPACT_END}\nbefore\n{readme.MARKER_START}\nold\n{readme.MARKER_END}\nafter\n"
+            )
             with patch.object(readme, "README_PATH", path):
-                readme.update_readme(["org/lib"])
+                readme.update_readme([("org/lib", readme.datetime.now(readme.JST))])
                 result = path.read_text()
-                self.assertTrue(result.startswith(f"before\n{readme.MARKER_START}\n"))
+                self.assertIn(f"{readme.IMPACT_END}\nbefore\n{readme.MARKER_START}", result)
+                self.assertIn("| All time | **1** | 1 | 1 |", result)
+                self.assertNotIn("stale", result)
                 self.assertTrue(result.endswith(f"{readme.MARKER_END}\nafter\n"))
                 self.assertNotIn("old", result)
                 self.assertIn("https://github.com/org/lib/pulls", result)
-                readme.update_readme(["org/lib"])
+                readme.update_readme([("org/lib", readme.datetime.now(readme.JST))])
                 self.assertEqual(path.read_text(), result)

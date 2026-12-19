@@ -127,6 +127,17 @@ Small tools for everyday development and mobile testing.
 
 ## OSS Contributions
 
+<!-- IMPACT:START -->
+
+| Period | Merged PRs | Repositories | Owners |
+| :--- | ---: | ---: | ---: |
+| All time | **596** | 149 | 92 |
+| FY 2026 | **114** | 46 | 31 |
+
+<sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
+
+<!-- IMPACT:END -->
+
 Small, practical improvements to projects I use and care about.
 My contributions span mobile testing, JavaScript tooling, documentation, and developer experience.
 
