@@ -1,4 +1,6 @@
 import os
+import sys
+import time
 import requests
 from collections import defaultdict
 
@@ -10,6 +12,54 @@ MARKER_START = "<!-- CONTRIBUTIONS:START -->"
 MARKER_END = "<!-- CONTRIBUTIONS:END -->"
 
 SEARCH_QUERY = f"is:pr is:merged is:public author:{USERNAME}"
+MAX_ATTEMPTS = 4
+
+
+def fetch_search_page(query, variables):
+    # Only retry this read-only GraphQL query, never mutations.
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        delay = 2 ** attempt
+        try:
+            response = requests.post(
+                "https://api.github.com/graphql",
+                json={"query": query, "variables": variables},
+                headers={"Authorization": f"bearer {GITHUB_TOKEN}"},
+                timeout=(10, 30),
+            )
+        except requests.exceptions.SSLError:
+            raise
+        except (requests.Timeout, requests.ConnectionError) as exc:
+            if attempt == MAX_ATTEMPTS:
+                raise
+            reason = type(exc).__name__
+        else:
+            status = response.status_code
+            retry_after = response.headers.get("Retry-After")
+            exhausted = response.headers.get("X-RateLimit-Remaining") == "0"
+            limited = status == 429 or (status == 403 and (retry_after or exhausted))
+            if status == 200:
+                data = response.json()
+                limited = any(error.get("type") == "RATE_LIMITED"
+                              for error in data.get("errors", []))
+                if not limited:
+                    return data
+            elif not limited and status not in (500, 502, 503, 504):
+                response.raise_for_status()
+                return response.json()
+            if attempt == MAX_ATTEMPTS:
+                response.raise_for_status()
+                raise RuntimeError("GitHub GraphQL API のレート制限が解除されませんでした")
+            reason = "レート制限" if limited else f"HTTP {status}"
+            if retry_after is not None:
+                delay = max(delay, int(retry_after))
+            elif limited:
+                reset = response.headers.get("X-RateLimit-Reset")
+                delay = max(delay, int(reset) - int(time.time()) + 1) if reset and exhausted else 60
+            if delay > 60:
+                raise RuntimeError("GitHub API の待機時間が60秒を超えるため更新を中止します")
+        print(f"{reason}: {delay}秒後に再試行 ({attempt + 1}/{MAX_ATTEMPTS})", file=sys.stderr)
+        time.sleep(delay)
+
 
 def fetch_all_contributed_repos_via_search():
     repos = set()
@@ -44,13 +94,7 @@ def fetch_all_contributed_repos_via_search():
             "after": after
         }
 
-        response = requests.post(
-            "https://api.github.com/graphql",
-            json={"query": query, "variables": variables},
-            headers={"Authorization": f"bearer {GITHUB_TOKEN}"}
-        )
-
-        data = response.json()
+        data = fetch_search_page(query, variables)
 
         if "errors" in data:
             raise Exception(data["errors"])
