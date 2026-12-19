@@ -42,7 +42,7 @@ jobs:
               ((failed += 1))
               if [[ "$visibility" == "PUBLIC" ]]; then
                 echo "::error::$repo の同期に失敗しました。"
-                printf -- '- 同期失敗: `%s`\n' "$repo" >> "$GITHUB_STEP_SUMMARY"
+                printf -- '- 同期失敗: %s\n' "$repo" >> "$GITHUB_STEP_SUMMARY"
               else
                 ((hidden_failed += 1))
               fi
