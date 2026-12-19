@@ -1,8 +1,9 @@
 import os
 import sys
 import time
-import requests
 from collections import defaultdict
+
+import requests
 
 # 設定
 GITHUB_TOKEN = os.getenv("GH_TOKEN")
@@ -18,7 +19,7 @@ MAX_ATTEMPTS = 4
 def fetch_search_page(query, variables):
     # Only retry this read-only GraphQL query, never mutations.
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        delay = 2 ** attempt
+        delay = 2**attempt
         try:
             response = requests.post(
                 "https://api.github.com/graphql",
@@ -39,8 +40,9 @@ def fetch_search_page(query, variables):
             limited = status == 429 or (status == 403 and (retry_after or exhausted))
             if status == 200:
                 data = response.json()
-                limited = any(error.get("type") == "RATE_LIMITED"
-                              for error in data.get("errors", []))
+                limited = any(
+                    error.get("type") == "RATE_LIMITED" for error in data.get("errors", [])
+                )
                 if not limited:
                     return data
             elif not limited and status not in (500, 502, 503, 504):
@@ -89,10 +91,7 @@ def fetch_all_contributed_repos_via_search():
         }
         """
 
-        variables = {
-            "query": SEARCH_QUERY,
-            "after": after
-        }
+        variables = {"query": SEARCH_QUERY, "after": after}
 
         data = fetch_search_page(query, variables)
 
@@ -114,6 +113,7 @@ def fetch_all_contributed_repos_via_search():
         has_next_page = page_info["hasNextPage"]
 
     return sorted(repos)
+
 
 def update_readme(repos):
     grouped = defaultdict(list)
@@ -142,6 +142,7 @@ def update_readme(repos):
 
     with open(README_PATH, "w", encoding="utf-8") as f:
         f.write(updated)
+
 
 if __name__ == "__main__":
     if not GITHUB_TOKEN:

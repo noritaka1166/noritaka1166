@@ -16,14 +16,28 @@ class CsvOutputTests(unittest.TestCase):
                     self.assertEqual(safe_csv_cell(escaped), escaped)
 
     def test_csv_round_trip(self):
-        row = {"title": '=1,"quoted"\r\n@next', "repository": "+repo",
-               "pr_number": 42, "note": "修正: a+b=c", "empty": ""}
+        row = {
+            "title": '=1,"quoted"\r\n@next',
+            "repository": "+repo",
+            "pr_number": 42,
+            "note": "修正: a+b=c",
+            "empty": "",
+        }
         original = row.copy()
         data = csv_bytes([row], list(row))
         self.assertTrue(data.startswith(b"\xef\xbb\xbf"))
         self.assertTrue(data.endswith(b"\r\n"))
         parsed = list(csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline="")))
-        self.assertEqual(parsed, [{**original, "title": "[text] " + original["title"],
-                                   "repository": "[text] +repo", "pr_number": "42"}])
+        self.assertEqual(
+            parsed,
+            [
+                {
+                    **original,
+                    "title": "[text] " + original["title"],
+                    "repository": "[text] +repo",
+                    "pr_number": "42",
+                }
+            ],
+        )
         self.assertEqual(row, original)
         self.assertEqual(safe_csv_cell(42), 42)

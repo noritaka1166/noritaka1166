@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Collect public external OSS PRs merged during a Japanese fiscal year."""
+
 import argparse
 import csv
 import io
@@ -11,7 +12,8 @@ import sys
 import tempfile
 import time
 from collections import Counter
-from datetime import date, datetime, time as dtime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+from datetime import time as dtime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -20,8 +22,17 @@ from zoneinfo import ZoneInfo
 
 JST = ZoneInfo("Asia/Tokyo")
 UTC = timezone.utc
-COLUMNS = ["repository", "pr_number", "title", "created_at", "state",
-           "merged", "merged_at", "closed_at", "url"]
+COLUMNS = [
+    "repository",
+    "pr_number",
+    "title",
+    "created_at",
+    "state",
+    "merged",
+    "merged_at",
+    "closed_at",
+    "url",
+]
 
 
 def timestamp(value):
@@ -29,8 +40,7 @@ def timestamp(value):
 
 
 def fiscal_bounds(year):
-    return (datetime(year, 4, 1, tzinfo=JST),
-            datetime(year + 1, 4, 1, tzinfo=JST))
+    return (datetime(year, 4, 1, tzinfo=JST), datetime(year + 1, 4, 1, tzinfo=JST))
 
 
 def current_fy(now):
@@ -52,9 +62,11 @@ class GitHub:
         url = "https://api.github.com" + path
         if params:
             url += "?" + urlencode(params)
-        headers = {"Accept": "application/vnd.github+json",
-                   "X-GitHub-Api-Version": "2026-03-10",
-                   "User-Agent": "external-oss-pr-collector"}
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2026-03-10",
+            "User-Agent": "external-oss-pr-collector",
+        }
         if self.token:
             headers["Authorization"] = "Bearer " + self.token
         for attempt in range(5):
@@ -76,15 +88,19 @@ class GitHub:
             if attempt == 4:
                 raise RuntimeError(f"GitHub API retries exhausted: {path}")
             if delay > 900:
-                raise RuntimeError("API rate limit requires a wait longer than 15 minutes; retry later")
+                raise RuntimeError(
+                    "API rate limit requires a wait longer than 15 minutes; retry later"
+                )
             print(f"API再試行: {delay:.0f}秒待機", file=sys.stderr)
             time.sleep(delay)
         raise RuntimeError("GitHub API request failed")
 
 
 def search_window(api, author, first, last, audit):
-    query = (f"is:pr author:{author} is:merged is:public "
-             f"merged:{first.isoformat()}..{last.isoformat()} -user:{author}")
+    query = (
+        f"is:pr author:{author} is:merged is:public "
+        f"merged:{first.isoformat()}..{last.isoformat()} -user:{author}"
+    )
     params = {"q": query, "per_page": 100, "sort": "created", "order": "asc"}
     result = api.get("/search/issues", params)
     for _ in range(2):
@@ -93,10 +109,13 @@ def search_window(api, author, first, last, audit):
         result = api.get("/search/issues", params)
     if result.get("incomplete_results") or result["total_count"] > 1000:
         if first == last:
-            raise RuntimeError(f"Search incomplete or over 1000 results on {first}; CSV not updated")
+            raise RuntimeError(
+                f"Search incomplete or over 1000 results on {first}; CSV not updated"
+            )
         midpoint = first + (last - first) // 2
-        return (search_window(api, author, first, midpoint, audit) +
-                search_window(api, author, midpoint + timedelta(days=1), last, audit))
+        return search_window(api, author, first, midpoint, audit) + search_window(
+            api, author, midpoint + timedelta(days=1), last, audit
+        )
     expected = result["total_count"]
     items = result["items"]
     for page in range(2, math.ceil(expected / 100) + 1):
@@ -149,45 +168,65 @@ def collect(api, author, year, as_of):
                 raise RuntimeError("Search returned a private repository")
             if meta["owner"]["login"].casefold() == author.casefold():
                 continue
-            repositories[target] = {"owner": meta["owner"]["login"],
-                                    "fork": meta["fork"],
-                                    "parent": (meta.get("parent") or {}).get("full_name", "")}
+            repositories[target] = {
+                "owner": meta["owner"]["login"],
+                "fork": meta["fork"],
+                "parent": (meta.get("parent") or {}).get("full_name", ""),
+            }
         records[(target.casefold(), number)] = {
-            "repository": target, "pr_number": number, "title": pr["title"],
-            "created_at": pr["created_at"], "state": pr["state"],
-            "merged": "true", "merged_at": pr["merged_at"],
-            "closed_at": pr["closed_at"] or "", "url": pr["html_url"]}
-    rows = sorted(records.values(),
-                  key=lambda r: (*[x.casefold() for x in r["repository"].split("/")],
-                                 r["pr_number"]))
+            "repository": target,
+            "pr_number": number,
+            "title": pr["title"],
+            "created_at": pr["created_at"],
+            "state": pr["state"],
+            "merged": "true",
+            "merged_at": pr["merged_at"],
+            "closed_at": pr["closed_at"] or "",
+            "url": pr["html_url"],
+        }
+    rows = sorted(
+        records.values(),
+        key=lambda r: (*[x.casefold() for x in r["repository"].split("/")], r["pr_number"]),
+    )
     counts = Counter(r["repository"] for r in rows)
     summary = []
     for repo in sorted(counts, key=lambda x: tuple(p.casefold() for p in x.split("/"))):
         meta = repositories[repo]
-        created = sum(start <= timestamp(r["created_at"]) < end
-                      for r in rows if r["repository"] == repo)
-        summary.append({"repo_owner": meta["owner"], "repository": repo,
-                        "merged_pr_count": counts[repo],
-                        "created_in_fy_pr_count": created,
-                        "created_before_fy_pr_count": counts[repo] - created,
-                        "is_fork": str(meta["fork"]).lower(),
-                        "parent_repository": meta["parent"],
-                        "repository_url": f"https://github.com/{repo}"})
-    report = {"author": author, "fiscal_year": year, "timezone": "Asia/Tokyo",
-              "period_start": start.isoformat(), "period_end_exclusive": end.isoformat(),
-              "as_of": as_of.astimezone(JST).isoformat(),
-              "pr_count": len(rows), "repository_count": len(counts),
-              "owner_count": len({r["repo_owner"] for r in summary}),
-              "search_candidates": len(items), "search_windows": audit,
-              "notice": "公開・検索索引登録済みPRが対象。削除・非公開化・索引反映遅延・移管履歴による欠落は保証できません。"}
+        created = sum(
+            start <= timestamp(r["created_at"]) < end for r in rows if r["repository"] == repo
+        )
+        summary.append(
+            {
+                "repo_owner": meta["owner"],
+                "repository": repo,
+                "merged_pr_count": counts[repo],
+                "created_in_fy_pr_count": created,
+                "created_before_fy_pr_count": counts[repo] - created,
+                "is_fork": str(meta["fork"]).lower(),
+                "parent_repository": meta["parent"],
+                "repository_url": f"https://github.com/{repo}",
+            }
+        )
+    report = {
+        "author": author,
+        "fiscal_year": year,
+        "timezone": "Asia/Tokyo",
+        "period_start": start.isoformat(),
+        "period_end_exclusive": end.isoformat(),
+        "as_of": as_of.astimezone(JST).isoformat(),
+        "pr_count": len(rows),
+        "repository_count": len(counts),
+        "owner_count": len({r["repo_owner"] for r in summary}),
+        "search_candidates": len(items),
+        "search_windows": audit,
+        "notice": "公開・検索索引登録済みPRが対象。削除・非公開化・索引反映遅延・移管履歴による欠落は保証できません。",
+    }
     return rows, summary, report
 
 
 def safe_csv_cell(value):
     # Use a visible prefix because spreadsheets can discard leading apostrophes.
-    if isinstance(value, str) and re.match(
-        r"[\s\ufeff\u200b]*[=+@＝＋－＠\t\r\n-]", value
-    ):
+    if isinstance(value, str) and re.match(r"[\s\ufeff\u200b]*[=+@＝＋－＠\t\r\n-]", value):
         return "[text] " + value
     return value
 
@@ -208,12 +247,21 @@ def csv_bytes(rows, columns):
 def write_outputs(directory, author, year, rows, summary, report):
     directory.mkdir(parents=True, exist_ok=True)
     prefix = f"{author}_external_oss_merged_prs_fy{year}"
-    summary_columns = ["repo_owner", "repository", "merged_pr_count",
-                       "created_in_fy_pr_count", "created_before_fy_pr_count",
-                       "is_fork", "parent_repository", "repository_url"]
-    payloads = {prefix + ".csv": csv_bytes(rows, COLUMNS),
-                prefix + "_by_repository.csv": csv_bytes(summary, summary_columns),
-                prefix + "_report.json": (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode()}
+    summary_columns = [
+        "repo_owner",
+        "repository",
+        "merged_pr_count",
+        "created_in_fy_pr_count",
+        "created_before_fy_pr_count",
+        "is_fork",
+        "parent_repository",
+        "repository_url",
+    ]
+    payloads = {
+        prefix + ".csv": csv_bytes(rows, COLUMNS),
+        prefix + "_by_repository.csv": csv_bytes(summary, summary_columns),
+        prefix + "_report.json": (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode(),
+    }
     # Finish all requests and validation before replacing any output.
     with tempfile.TemporaryDirectory(dir=directory) as temporary:
         for name, data in payloads.items():
@@ -245,8 +293,10 @@ def main():
     api = GitHub(os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"))
     rows, summary, report = collect(api, args.author, year, as_of)
     write_outputs(args.output_dir, args.author, year, rows, summary, report)
-    message = (f"FY{year}: {len(rows)}件 / {report['repository_count']}リポジトリ / "
-               f"{report['owner_count']} owner\n集計日時: {report['as_of']}\n")
+    message = (
+        f"FY{year}: {len(rows)}件 / {report['repository_count']}リポジトリ / "
+        f"{report['owner_count']} owner\n集計日時: {report['as_of']}\n"
+    )
     print(message)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:

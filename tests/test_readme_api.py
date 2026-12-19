@@ -18,8 +18,12 @@ def response(status, **headers):
 @patch("update_readme.requests.post")
 class SearchTests(unittest.TestCase):
     def test_retry_same_page(self, post, sleep):
-        post.side_effect = [requests.Timeout(), requests.ConnectionError(),
-                            response(503), response(200)]
+        post.side_effect = [
+            requests.Timeout(),
+            requests.ConnectionError(),
+            response(503),
+            response(200),
+        ]
         self.assertEqual(fetch_search_page("query", {"after": "cursor"}), {"data": {}})
         self.assertEqual(sleep.call_args_list, [call(2), call(4), call(8)])
         self.assertEqual(post.call_args.kwargs["timeout"], (10, 30))
@@ -46,8 +50,9 @@ class SearchTests(unittest.TestCase):
         sleep.assert_called_once_with(5)
 
     def test_long_wait(self, post, sleep):
-        post.return_value = response(403, **{"X-RateLimit-Remaining": "0",
-                                             "X-RateLimit-Reset": "9999999999"})
+        post.return_value = response(
+            403, **{"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "9999999999"}
+        )
         with self.assertRaises(RuntimeError):
             fetch_search_page("query", {})
         sleep.assert_not_called()
