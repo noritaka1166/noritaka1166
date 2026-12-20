@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **596** | 149 | 92 |
-| FY 2026 | **114** | 46 | 31 |
+| All time | **599** | 149 | 92 |
+| FY 2026 | **117** | 46 | 31 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
