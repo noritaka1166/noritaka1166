@@ -29,7 +29,7 @@ mylesmmurphy,mylesmmurphy/prettify-ts,1,1,0,false,,https://github.com/mylesmmurp
 redhat-developer,redhat-developer/vscode-yaml,4,4,0,false,,https://github.com/redhat-developer/vscode-yaml
 redhat-developer,redhat-developer/yaml-language-server,2,2,0,false,,https://github.com/redhat-developer/yaml-language-server
 SeleniumHQ,SeleniumHQ/seleniumhq.github.io,30,30,0,false,,https://github.com/SeleniumHQ/seleniumhq.github.io
-sidorares,sidorares/node-mysql2,6,6,0,false,,https://github.com/sidorares/node-mysql2
+sidorares,sidorares/node-mysql2,7,7,0,false,,https://github.com/sidorares/node-mysql2
 SudoKillMe,SudoKillMe/vscode-extensions-open-in-browser,4,4,0,false,,https://github.com/SudoKillMe/vscode-extensions-open-in-browser
 team-mirai,team-mirai/marumie,2,2,0,false,,https://github.com/team-mirai/marumie
 team-mirai,team-mirai/mirai-gikai,1,1,0,false,,https://github.com/team-mirai/mirai-gikai
@@ -43,5 +43,5 @@ webdriverio,webdriverio/expect-webdriverio,2,2,0,false,,https://github.com/webdr
 webdriverio,webdriverio/guinea-pig,1,1,0,false,,https://github.com/webdriverio/guinea-pig
 webdriverio,webdriverio/webdriverio,1,1,0,false,,https://github.com/webdriverio/webdriverio
 webpack,webpack/webpack-cli,1,1,0,false,,https://github.com/webpack/webpack-cli
-yargs,yargs/yargs,1,0,1,false,,https://github.com/yargs/yargs
+yargs,yargs/yargs,2,1,1,false,,https://github.com/yargs/yargs
 yoavbls,yoavbls/pretty-ts-errors,1,1,0,false,,https://github.com/yoavbls/pretty-ts-errors

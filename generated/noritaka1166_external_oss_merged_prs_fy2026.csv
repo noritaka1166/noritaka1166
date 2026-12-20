@@ -84,6 +84,7 @@ sidorares/node-mysql2,4372,docs(website): fix typos in documentation,2026-07-05T
 sidorares/node-mysql2,4825,chore: remove unused wait-port script,2026-12-19T12:54:55Z,closed,true,2026-12-19T21:57:53Z,2026-12-19T21:57:53Z,https://github.com/sidorares/node-mysql2/pull/4825
 sidorares/node-mysql2,4826,chore: remove obsolete named-placeholders types,2026-12-19T15:18:51Z,closed,true,2026-12-19T21:32:43Z,2026-12-19T21:32:43Z,https://github.com/sidorares/node-mysql2/pull/4826
 sidorares/node-mysql2,4827,docs: fix missing RowDataPacket import in TypeScript example,2026-12-19T15:28:53Z,closed,true,2026-12-19T21:16:06Z,2026-12-19T21:16:06Z,https://github.com/sidorares/node-mysql2/pull/4827
+sidorares/node-mysql2,4828,docs: fix missing SQL in pool query example,2026-12-19T15:35:19Z,closed,true,2026-12-20T05:55:19Z,2026-12-20T05:55:19Z,https://github.com/sidorares/node-mysql2/pull/4828
 SudoKillMe/vscode-extensions-open-in-browser,108,chore: remove unused @types/mocha dependency,2026-09-28T10:31:15Z,closed,true,2026-09-28T10:45:45Z,2026-09-28T10:45:45Z,https://github.com/SudoKillMe/vscode-extensions-open-in-browser/pull/108
 SudoKillMe/vscode-extensions-open-in-browser,109,fix: declare Node.js and VS Code types in tsconfig,2026-09-28T11:00:53Z,closed,true,2026-09-29T03:02:02Z,2026-09-29T03:02:02Z,https://github.com/SudoKillMe/vscode-extensions-open-in-browser/pull/109
 SudoKillMe/vscode-extensions-open-in-browser,113,chore: replace TSLint with ESLint,2026-09-29T04:10:20Z,closed,true,2026-10-03T12:05:34Z,2026-10-03T12:05:34Z,https://github.com/SudoKillMe/vscode-extensions-open-in-browser/pull/113
@@ -115,4 +116,5 @@ webdriverio/guinea-pig,12,ci: update deploy workflow to node 22 and use npm ci,2
 webdriverio/webdriverio,15307,chore: remove crowdin badge and related configuration file,2026-06-07T06:19:23Z,closed,true,2026-06-08T04:28:15Z,2026-06-08T04:28:15Z,https://github.com/webdriverio/webdriverio/pull/15307
 webpack/webpack-cli,4810,chore: remove unused cross-env dependency,2026-07-19T03:29:41Z,closed,true,2026-07-20T16:09:47Z,2026-07-20T16:09:47Z,https://github.com/webpack/webpack-cli/pull/4810
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
+yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yoavbls/pretty-ts-errors,239,fix: correct typos in docs and comments,2026-10-17T09:15:17Z,closed,true,2026-10-18T08:51:02Z,2026-10-18T08:51:02Z,https://github.com/yoavbls/pretty-ts-errors/pull/239
