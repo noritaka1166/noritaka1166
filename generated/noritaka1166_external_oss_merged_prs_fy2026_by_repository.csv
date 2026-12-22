@@ -5,13 +5,14 @@ appium,appium/appium-android-driver,3,3,0,false,,https://github.com/appium/appiu
 appium,appium/appium-flutter-driver,1,1,0,false,,https://github.com/appium/appium-flutter-driver
 appium,appium/appium-xcuitest-driver,1,1,0,false,,https://github.com/appium/appium-xcuitest-driver
 azu,azu/promises-book,1,1,0,false,,https://github.com/azu/promises-book
-bcomnes,bcomnes/npm-run-all2,4,4,0,false,,https://github.com/bcomnes/npm-run-all2
+bcomnes,bcomnes/npm-run-all2,5,5,0,false,,https://github.com/bcomnes/npm-run-all2
 biomejs,biomejs/biome-vscode,1,1,0,false,,https://github.com/biomejs/biome-vscode
 biomejs,biomejs/website,2,2,0,false,,https://github.com/biomejs/website
 brianc,brianc/node-pg-copy-streams,1,1,0,false,,https://github.com/brianc/node-pg-copy-streams
 brianc,brianc/node-postgres,4,4,0,false,,https://github.com/brianc/node-postgres
 db-migrate,db-migrate/node-db-migrate,1,0,1,false,,https://github.com/db-migrate/node-db-migrate
 DefinitelyTyped,DefinitelyTyped/DefinitelyTyped,2,2,0,false,,https://github.com/DefinitelyTyped/DefinitelyTyped
+digitaldemocracy2030,digitaldemocracy2030/idobata,1,1,0,false,,https://github.com/digitaldemocracy2030/idobata
 digitaldemocracy2030,digitaldemocracy2030/polimoney,1,1,0,false,,https://github.com/digitaldemocracy2030/polimoney
 digitaldemocracy2030,digitaldemocracy2030/website,1,1,0,false,,https://github.com/digitaldemocracy2030/website
 dougle,dougle/aws-vpn-tab-close,1,0,1,false,,https://github.com/dougle/aws-vpn-tab-close
@@ -28,7 +29,7 @@ mswjs,mswjs/playwright,1,1,0,false,,https://github.com/mswjs/playwright
 mylesmmurphy,mylesmmurphy/prettify-ts,1,1,0,false,,https://github.com/mylesmmurphy/prettify-ts
 open-cli-tools,open-cli-tools/concurrently,2,2,0,false,,https://github.com/open-cli-tools/concurrently
 redhat-developer,redhat-developer/vscode-yaml,4,4,0,false,,https://github.com/redhat-developer/vscode-yaml
-redhat-developer,redhat-developer/yaml-language-server,2,2,0,false,,https://github.com/redhat-developer/yaml-language-server
+redhat-developer,redhat-developer/yaml-language-server,3,3,0,false,,https://github.com/redhat-developer/yaml-language-server
 SeleniumHQ,SeleniumHQ/seleniumhq.github.io,30,30,0,false,,https://github.com/SeleniumHQ/seleniumhq.github.io
 sidorares,sidorares/node-mysql2,7,7,0,false,,https://github.com/sidorares/node-mysql2
 SudoKillMe,SudoKillMe/vscode-extensions-open-in-browser,4,4,0,false,,https://github.com/SudoKillMe/vscode-extensions-open-in-browser

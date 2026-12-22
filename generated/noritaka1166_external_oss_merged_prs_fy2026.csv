@@ -13,6 +13,7 @@ bcomnes/npm-run-all2,232,fix: update Node.js version requirements,2026-06-07T10:
 bcomnes/npm-run-all2,237,chore: update schema version in .knip.jsonc to v6,2026-06-13T03:12:49Z,closed,true,2026-06-21T17:06:54Z,2026-06-21T17:06:54Z,https://github.com/bcomnes/npm-run-all2/pull/237
 bcomnes/npm-run-all2,254,docs: fix default argument placeholder syntax,2026-09-25T22:06:49Z,closed,true,2026-10-20T23:50:56Z,2026-10-20T23:50:56Z,https://github.com/bcomnes/npm-run-all2/pull/254
 bcomnes/npm-run-all2,255,fix: honor explicit nodeRun options and clarify Node API docs,2026-09-26T01:23:46Z,closed,true,2026-10-21T20:31:48Z,2026-10-21T20:31:48Z,https://github.com/bcomnes/npm-run-all2/pull/255
+bcomnes/npm-run-all2,280,docs: update contributing commands,2026-12-21T19:24:32Z,closed,true,2026-12-21T21:24:24Z,2026-12-21T21:24:25Z,https://github.com/bcomnes/npm-run-all2/pull/280
 biomejs/biome-vscode,1171,refactor: simplify command subscription registration,2026-09-28T15:19:40Z,closed,true,2026-10-07T16:33:51Z,2026-10-07T16:33:51Z,https://github.com/biomejs/biome-vscode/pull/1171
 biomejs/website,4586,chore(deps): remove unused rehype-autolink-headings,2026-09-28T13:05:46Z,closed,true,2026-09-28T17:19:07Z,2026-09-28T17:19:07Z,https://github.com/biomejs/website/pull/4586
 biomejs/website,4589,chore: remove unused remark-toc dependency,2026-09-29T15:48:44Z,closed,true,2026-09-29T16:11:21Z,2026-09-29T16:11:21Z,https://github.com/biomejs/website/pull/4589
@@ -24,6 +25,7 @@ brianc/node-postgres,3790,chore(pg-connection-string): remove unused istanbul de
 db-migrate/node-db-migrate,842,chore: fix typos,2025-08-29T15:22:28Z,closed,true,2026-10-08T22:00:04Z,2026-10-08T22:00:04Z,https://github.com/db-migrate/node-db-migrate/pull/842
 DefinitelyTyped/DefinitelyTyped,75150,chore: migrate husky to v9,2026-06-20T10:20:52Z,closed,true,2026-06-24T16:39:20Z,2026-06-24T16:39:20Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75150
 DefinitelyTyped/DefinitelyTyped,75151,Sync Japanese README with current docs,2026-06-20T11:37:29Z,closed,true,2026-06-24T16:42:28Z,2026-06-24T16:42:29Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75151
+digitaldemocracy2030/idobata,506,ci: チェックワークフローで npm ci を使用する,2026-07-21T03:39:14Z,closed,true,2026-12-21T06:44:09Z,2026-12-21T06:44:09Z,https://github.com/digitaldemocracy2030/idobata/pull/506
 digitaldemocracy2030/polimoney,258,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:40:38Z,closed,true,2026-11-03T13:19:08Z,2026-11-03T13:19:08Z,https://github.com/digitaldemocracy2030/polimoney/pull/258
 digitaldemocracy2030/website,223,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:23:42Z,closed,true,2026-10-30T08:44:40Z,2026-10-30T08:44:41Z,https://github.com/digitaldemocracy2030/website/pull/223
 dougle/aws-vpn-tab-close,7,Add Japanese authentication message support in content.js,2025-04-19T06:15:08Z,closed,true,2026-08-21T09:29:21Z,2026-08-21T09:29:21Z,https://github.com/dougle/aws-vpn-tab-close/pull/7
@@ -49,6 +51,7 @@ redhat-developer/vscode-yaml,1285,chore: remove unused @types/webpack dependency
 redhat-developer/vscode-yaml,1286,chore: remove unused ts-node dependency,2026-09-29T11:02:21Z,closed,true,2026-10-01T17:38:00Z,2026-10-01T17:38:00Z,https://github.com/redhat-developer/vscode-yaml/pull/1286
 redhat-developer/vscode-yaml,1288,chore: remove unused vscode-nls dependency,2026-10-01T22:39:45Z,closed,true,2026-10-02T13:03:12Z,2026-10-02T13:03:12Z,https://github.com/redhat-developer/vscode-yaml/pull/1288
 redhat-developer/yaml-language-server,1351,chore: remove unused mocha-lcov-reporter dependency,2026-10-02T17:03:28Z,closed,true,2026-10-02T21:19:12Z,2026-10-02T21:19:12Z,https://github.com/redhat-developer/yaml-language-server/pull/1351
+redhat-developer/yaml-language-server,1356,"fix: correct typos in comments, test descriptions, and parameter name",2026-10-03T03:19:07Z,closed,true,2026-12-21T14:31:25Z,2026-12-21T14:31:25Z,https://github.com/redhat-developer/yaml-language-server/pull/1356
 redhat-developer/yaml-language-server,1357,chore: remove redundant direct dependency on @typescript-eslint/parser,2026-10-03T03:32:32Z,closed,true,2026-10-07T22:58:50Z,2026-10-07T22:58:50Z,https://github.com/redhat-developer/yaml-language-server/pull/1357
 SeleniumHQ/seleniumhq.github.io,2661,Replace Twitter icon with X,2026-06-13T23:42:47Z,closed,true,2026-06-15T04:26:46Z,2026-06-15T04:26:46Z,https://github.com/SeleniumHQ/seleniumhq.github.io/pull/2661
 SeleniumHQ/seleniumhq.github.io,2662,fix: correct typos in history documentation,2026-06-20T12:24:50Z,closed,true,2026-06-22T08:58:38Z,2026-06-22T08:58:39Z,https://github.com/SeleniumHQ/seleniumhq.github.io/pull/2662
