@@ -122,4 +122,5 @@ webdriverio/webdriverio,15307,chore: remove crowdin badge and related configurat
 webpack/webpack-cli,4810,chore: remove unused cross-env dependency,2026-07-19T03:29:41Z,closed,true,2026-07-20T16:09:47Z,2026-07-20T16:09:47Z,https://github.com/webpack/webpack-cli/pull/4810
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
+yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691
 yoavbls/pretty-ts-errors,239,fix: correct typos in docs and comments,2026-10-17T09:15:17Z,closed,true,2026-10-18T08:51:02Z,2026-10-18T08:51:02Z,https://github.com/yoavbls/pretty-ts-errors/pull/239

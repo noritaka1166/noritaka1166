@@ -45,5 +45,5 @@ webdriverio,webdriverio/expect-webdriverio,2,2,0,false,,https://github.com/webdr
 webdriverio,webdriverio/guinea-pig,1,1,0,false,,https://github.com/webdriverio/guinea-pig
 webdriverio,webdriverio/webdriverio,1,1,0,false,,https://github.com/webdriverio/webdriverio
 webpack,webpack/webpack-cli,1,1,0,false,,https://github.com/webpack/webpack-cli
-yargs,yargs/yargs,2,1,1,false,,https://github.com/yargs/yargs
+yargs,yargs/yargs,3,2,1,false,,https://github.com/yargs/yargs
 yoavbls,yoavbls/pretty-ts-errors,1,1,0,false,,https://github.com/yoavbls/pretty-ts-errors
