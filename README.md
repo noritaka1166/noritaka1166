@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **606** | 149 | 92 |
-| FY 2026 | **124** | 48 | 32 |
+| All time | **607** | 149 | 92 |
+| FY 2026 | **125** | 48 | 32 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
@@ -180,8 +180,6 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
 - **adaltas**
   - [node-csv](https://github.com/adaltas/node-csv/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [node-csv-docs](https://github.com/adaltas/node-csv-docs/pulls?q=is%3Apr+author%3Anoritaka1166)
-- **antfu**
-  - [node-modules-inspector](https://github.com/antfu/node-modules-inspector/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **appium**
   - [VodQAReactNative](https://github.com/appium/VodQAReactNative/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium](https://github.com/appium/appium/pulls?q=is%3Apr+author%3Anoritaka1166)
@@ -276,6 +274,8 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [lint-staged](https://github.com/lint-staged/lint-staged/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **lmstudio-ai**
   - [docs](https://github.com/lmstudio-ai/docs/pulls?q=is%3Apr+author%3Anoritaka1166)
+- **made-in-common**
+  - [node-modules-inspector](https://github.com/made-in-common/node-modules-inspector/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **marp-team**
   - [marp-cli](https://github.com/marp-team/marp-cli/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [marp-vscode](https://github.com/marp-team/marp-vscode/pulls?q=is%3Apr+author%3Anoritaka1166)
