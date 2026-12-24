@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **607** | 149 | 92 |
-| FY 2026 | **125** | 48 | 32 |
+| All time | **613** | 150 | 93 |
+| FY 2026 | **131** | 49 | 33 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
@@ -391,6 +391,8 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [pretty-ts-errors](https://github.com/yoavbls/pretty-ts-errors/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **yoshiko-pg**
   - [difit](https://github.com/yoshiko-pg/difit/pulls?q=is%3Apr+author%3Anoritaka1166)
+- **zenn-dev**
+  - [zenn-editor](https://github.com/zenn-dev/zenn-editor/pulls?q=is%3Apr+author%3Anoritaka1166)
 <!-- CONTRIBUTIONS:END -->
 
 </details>
