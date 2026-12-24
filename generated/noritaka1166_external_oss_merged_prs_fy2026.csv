@@ -124,3 +124,9 @@ yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691
 yoavbls/pretty-ts-errors,239,fix: correct typos in docs and comments,2026-10-17T09:15:17Z,closed,true,2026-10-18T08:51:02Z,2026-10-18T08:51:02Z,https://github.com/yoavbls/pretty-ts-errors/pull/239
+zenn-dev/zenn-editor,787,chore(zenn-cli): remove redundant @types/js-yaml dependency,2026-12-16T21:03:09Z,closed,true,2026-12-24T02:00:20Z,2026-12-24T02:00:20Z,https://github.com/zenn-dev/zenn-editor/pull/787
+zenn-dev/zenn-editor,788,chore(zenn-cli): remove redundant @types/node-fetch dependency,2026-12-16T21:09:02Z,closed,true,2026-12-24T02:00:39Z,2026-12-24T02:00:39Z,https://github.com/zenn-dev/zenn-editor/pull/788
+zenn-dev/zenn-editor,789,chore(zenn-cli): remove redundant @types/styled-components dependency,2026-12-16T21:12:43Z,closed,true,2026-12-24T02:00:57Z,2026-12-24T02:00:57Z,https://github.com/zenn-dev/zenn-editor/pull/789
+zenn-dev/zenn-editor,790,chore(zenn-markdown-html): remove direct dependency on @types/markdow…,2026-12-16T21:17:24Z,closed,true,2026-12-24T02:01:36Z,2026-12-24T02:01:36Z,https://github.com/zenn-dev/zenn-editor/pull/790
+zenn-dev/zenn-editor,791,chore(zenn-cli): remove redundant @types/configstore dependency,2026-12-16T21:20:40Z,closed,true,2026-12-24T02:01:58Z,2026-12-24T02:01:58Z,https://github.com/zenn-dev/zenn-editor/pull/791
+zenn-dev/zenn-editor,792,chore(zenn-cli): remove redundant path dev dependency,2026-12-16T21:24:33Z,closed,true,2026-12-24T02:02:13Z,2026-12-24T02:02:13Z,https://github.com/zenn-dev/zenn-editor/pull/792
