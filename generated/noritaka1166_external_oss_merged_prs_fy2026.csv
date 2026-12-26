@@ -1,4 +1,6 @@
 ﻿repository,pr_number,title,created_at,state,merged,merged_at,closed_at,url
+0xff-ai/ael,213,docs: update language support table in README,2026-12-25T03:52:29Z,closed,true,2026-12-26T00:33:56Z,2026-12-26T00:33:56Z,https://github.com/0xff-ai/ael/pull/213
+0xff-ai/ael,214,docs: replace outdated crate count with a role-based workspace description,2026-12-25T03:57:47Z,closed,true,2026-12-26T00:31:06Z,2026-12-26T00:31:06Z,https://github.com/0xff-ai/ael/pull/214
 adaltas/node-csv,487,chore: update GitHub Actions to use checkout@v6 and setup-node@v6,2026-06-13T05:54:23Z,closed,true,2026-06-13T12:01:38Z,2026-06-13T12:01:38Z,https://github.com/adaltas/node-csv/pull/487
 adaltas/node-csv,488,ci: use npm ci with ignored scripts,2026-06-13T06:59:58Z,closed,true,2026-09-23T09:23:13Z,2026-09-23T09:23:13Z,https://github.com/adaltas/node-csv/pull/488
 adaltas/node-csv-docs,152,fix: correct typos in documentation and component names,2026-06-09T18:06:24Z,closed,true,2026-06-09T18:34:51Z,2026-06-09T18:34:51Z,https://github.com/adaltas/node-csv-docs/pull/152
@@ -39,6 +41,7 @@ jest-community/jest-extended,967,docs: fix typo in contributing guide,2026-09-21
 jest-community/jest-extended,968,chore(website): update Twitter links to X,2026-09-21T09:39:35Z,closed,true,2026-09-21T17:16:24Z,2026-09-21T17:16:24Z,https://github.com/jest-community/jest-extended/pull/968
 jest-community/jest-extended,976,fix: support BigInt in toBeInteger,2026-10-18T05:05:39Z,closed,true,2026-11-09T02:16:04Z,2026-11-09T02:16:04Z,https://github.com/jest-community/jest-extended/pull/976
 jest-community/jest-extended,978,fix: exclude negative infinity from toBeNegative,2026-10-18T05:45:25Z,closed,true,2026-11-08T21:15:27Z,2026-11-08T21:15:27Z,https://github.com/jest-community/jest-extended/pull/978
+jestjs/jest,16472,docs: update Twitter links and branding to X,2026-09-28T12:34:17Z,closed,true,2026-12-25T11:51:48Z,2026-12-25T11:51:48Z,https://github.com/jestjs/jest/pull/16472
 meta/lexical,8693,[lexical] Chore: Remove unused tmp dependency,2026-06-13T15:24:28Z,closed,true,2026-06-13T15:52:35Z,2026-06-13T15:52:35Z,https://github.com/meta/lexical/pull/8693
 microsoft/playwright.dev,2060,docs: update Twitter links to X,2026-06-21T04:34:03Z,closed,true,2026-06-22T14:59:00Z,2026-06-22T14:59:00Z,https://github.com/microsoft/playwright.dev/pull/2060
 microsoft/vscode-eslint,2032,refactor: replace substr with slice & use startsWith and endsWith,2025-06-28T09:07:51Z,closed,true,2026-10-16T16:07:04Z,2026-10-16T16:07:04Z,https://github.com/microsoft/vscode-eslint/pull/2032
@@ -115,6 +118,8 @@ vavkamil/awesome-vulnerable-apps,52,docs: update app links and clarify Allsafe A
 vavkamil/awesome-vulnerable-apps,53,docs: add OWASP NodeGoat to Node.js applications,2026-10-03T04:38:13Z,closed,true,2026-10-04T09:18:14Z,2026-10-04T09:18:14Z,https://github.com/vavkamil/awesome-vulnerable-apps/pull/53
 vavkamil/awesome-vulnerable-apps,54,docs: add DVMCP to vulnerable applications list,2026-10-04T17:17:45Z,closed,true,2026-10-05T18:22:56Z,2026-10-05T18:22:56Z,https://github.com/vavkamil/awesome-vulnerable-apps/pull/54
 vavkamil/awesome-vulnerable-apps,55,docs: add OWASP Security Shepherd to OWASP Top 10 list,2026-10-06T15:48:03Z,closed,true,2026-10-14T11:00:21Z,2026-10-14T11:00:22Z,https://github.com/vavkamil/awesome-vulnerable-apps/pull/55
+vitest-dev/eslint-plugin-vitest,966,docs: clarify maxNumberOfTopLevelDescribes option,2026-09-23T15:05:40Z,closed,true,2026-12-25T09:42:05Z,2026-12-25T09:42:05Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/966
+vitest-dev/eslint-plugin-vitest,967,chore: remove unused tsx devDependency,2026-09-23T15:32:35Z,closed,true,2026-12-25T09:41:30Z,2026-12-25T09:41:30Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/967
 webdriverio/expect-webdriverio,2120,chore: remove shelljs dependency,2026-06-13T16:28:25Z,closed,true,2026-06-14T12:16:54Z,2026-06-14T12:16:54Z,https://github.com/webdriverio/expect-webdriverio/pull/2120
 webdriverio/expect-webdriverio,2121,chore: fix husky install deprecation warning,2026-06-13T16:46:20Z,closed,true,2026-06-14T12:16:04Z,2026-06-14T12:16:04Z,https://github.com/webdriverio/expect-webdriverio/pull/2121
 webdriverio/guinea-pig,12,ci: update deploy workflow to node 22 and use npm ci,2026-06-14T14:05:50Z,closed,true,2026-09-20T14:07:15Z,2026-09-20T14:07:15Z,https://github.com/webdriverio/guinea-pig/pull/12

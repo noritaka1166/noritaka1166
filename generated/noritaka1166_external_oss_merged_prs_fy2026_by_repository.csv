@@ -1,4 +1,5 @@
 ﻿repo_owner,repository,merged_pr_count,created_in_fy_pr_count,created_before_fy_pr_count,is_fork,parent_repository,repository_url
+0xff-ai,0xff-ai/ael,2,2,0,false,,https://github.com/0xff-ai/ael
 adaltas,adaltas/node-csv,2,2,0,false,,https://github.com/adaltas/node-csv
 adaltas,adaltas/node-csv-docs,2,2,0,false,,https://github.com/adaltas/node-csv-docs
 appium,appium/appium-android-driver,3,3,0,false,,https://github.com/appium/appium-android-driver
@@ -22,6 +23,7 @@ faker-js,faker-js/faker,1,1,0,false,,https://github.com/faker-js/faker
 jest-community,jest-community/awesome-jest,1,1,0,false,,https://github.com/jest-community/awesome-jest
 jest-community,jest-community/eslint-plugin-jest,2,2,0,false,,https://github.com/jest-community/eslint-plugin-jest
 jest-community,jest-community/jest-extended,4,4,0,false,,https://github.com/jest-community/jest-extended
+jestjs,jestjs/jest,1,1,0,false,,https://github.com/jestjs/jest
 meta,meta/lexical,1,1,0,false,,https://github.com/meta/lexical
 microsoft,microsoft/playwright.dev,1,1,0,false,,https://github.com/microsoft/playwright.dev
 microsoft,microsoft/vscode-eslint,1,0,1,false,,https://github.com/microsoft/vscode-eslint
@@ -41,6 +43,7 @@ usernamehw,usernamehw/vscode-error-lens,2,2,0,true,phindle/error-lens,https://gi
 validatorjs,validatorjs/validator.js,2,0,2,false,,https://github.com/validatorjs/validator.js
 vavkamil,vavkamil/awesome-bugbounty-tools,4,4,0,false,,https://github.com/vavkamil/awesome-bugbounty-tools
 vavkamil,vavkamil/awesome-vulnerable-apps,6,6,0,false,,https://github.com/vavkamil/awesome-vulnerable-apps
+vitest-dev,vitest-dev/eslint-plugin-vitest,2,2,0,false,,https://github.com/vitest-dev/eslint-plugin-vitest
 webdriverio,webdriverio/expect-webdriverio,2,2,0,false,,https://github.com/webdriverio/expect-webdriverio
 webdriverio,webdriverio/guinea-pig,1,1,0,false,,https://github.com/webdriverio/guinea-pig
 webdriverio,webdriverio/webdriverio,1,1,0,false,,https://github.com/webdriverio/webdriverio
