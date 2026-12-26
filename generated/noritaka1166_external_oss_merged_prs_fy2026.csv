@@ -5,6 +5,9 @@ adaltas/node-csv,487,chore: update GitHub Actions to use checkout@v6 and setup-n
 adaltas/node-csv,488,ci: use npm ci with ignored scripts,2026-06-13T06:59:58Z,closed,true,2026-09-23T09:23:13Z,2026-09-23T09:23:13Z,https://github.com/adaltas/node-csv/pull/488
 adaltas/node-csv-docs,152,fix: correct typos in documentation and component names,2026-06-09T18:06:24Z,closed,true,2026-06-09T18:34:51Z,2026-06-09T18:34:51Z,https://github.com/adaltas/node-csv-docs/pull/152
 adaltas/node-csv-docs,153,chore(ci): update Node.js version to 24.x and upgrade action versions,2026-06-09T23:00:10Z,closed,true,2026-06-10T06:12:09Z,2026-06-10T06:12:09Z,https://github.com/adaltas/node-csv-docs/pull/153
+appium/appium,23394,docs(appium): update driver and plugin import examples for Appium 4,2026-12-26T03:14:06Z,closed,true,2026-12-26T07:39:08Z,2026-12-26T07:39:08Z,https://github.com/appium/appium/pull/23394
+appium/appium,23403,docs(appium): update outdated routes link in plugin development guide,2026-12-26T10:24:47Z,closed,true,2026-12-26T10:51:53Z,2026-12-26T10:51:53Z,https://github.com/appium/appium/pull/23403
+appium/appium,23404,chore: remove obsolete nightly bundle scripts,2026-12-26T11:05:04Z,closed,true,2026-12-26T11:09:36Z,2026-12-26T11:09:36Z,https://github.com/appium/appium/pull/23404
 appium/appium-android-driver,1067,chore: remove unused XML test dependencies,2026-06-27T14:46:38Z,closed,true,2026-06-27T15:14:32Z,2026-06-27T15:14:32Z,https://github.com/appium/appium-android-driver/pull/1067
 appium/appium-android-driver,1068,ci: use shared PR title workflow,2026-06-27T15:02:56Z,closed,true,2026-06-27T15:10:59Z,2026-06-27T15:10:59Z,https://github.com/appium/appium-android-driver/pull/1068
 appium/appium-android-driver,1069,chore: Fix Prettier formatting,2026-06-27T15:07:33Z,closed,true,2026-06-27T15:08:53Z,2026-06-27T15:08:53Z,https://github.com/appium/appium-android-driver/pull/1069
@@ -120,11 +123,15 @@ vavkamil/awesome-vulnerable-apps,54,docs: add DVMCP to vulnerable applications l
 vavkamil/awesome-vulnerable-apps,55,docs: add OWASP Security Shepherd to OWASP Top 10 list,2026-10-06T15:48:03Z,closed,true,2026-10-14T11:00:21Z,2026-10-14T11:00:22Z,https://github.com/vavkamil/awesome-vulnerable-apps/pull/55
 vitest-dev/eslint-plugin-vitest,966,docs: clarify maxNumberOfTopLevelDescribes option,2026-09-23T15:05:40Z,closed,true,2026-12-25T09:42:05Z,2026-12-25T09:42:05Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/966
 vitest-dev/eslint-plugin-vitest,967,chore: remove unused tsx devDependency,2026-09-23T15:32:35Z,closed,true,2026-12-25T09:41:30Z,2026-12-25T09:41:30Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/967
+webdiscus/ansis,57,docs(contributing): fix outdated project references and typo,2026-12-26T07:37:06Z,closed,true,2026-12-26T11:35:06Z,2026-12-26T11:35:06Z,https://github.com/webdiscus/ansis/pull/57
+webdiscus/ansis,58,docs(readme): fix broken internal links,2026-12-26T07:41:12Z,closed,true,2026-12-26T11:32:53Z,2026-12-26T11:32:54Z,https://github.com/webdiscus/ansis/pull/58
 webdriverio/expect-webdriverio,2120,chore: remove shelljs dependency,2026-06-13T16:28:25Z,closed,true,2026-06-14T12:16:54Z,2026-06-14T12:16:54Z,https://github.com/webdriverio/expect-webdriverio/pull/2120
 webdriverio/expect-webdriverio,2121,chore: fix husky install deprecation warning,2026-06-13T16:46:20Z,closed,true,2026-06-14T12:16:04Z,2026-06-14T12:16:04Z,https://github.com/webdriverio/expect-webdriverio/pull/2121
 webdriverio/guinea-pig,12,ci: update deploy workflow to node 22 and use npm ci,2026-06-14T14:05:50Z,closed,true,2026-09-20T14:07:15Z,2026-09-20T14:07:15Z,https://github.com/webdriverio/guinea-pig/pull/12
 webdriverio/webdriverio,15307,chore: remove crowdin badge and related configuration file,2026-06-07T06:19:23Z,closed,true,2026-06-08T04:28:15Z,2026-06-08T04:28:15Z,https://github.com/webdriverio/webdriverio/pull/15307
 webpack/webpack-cli,4810,chore: remove unused cross-env dependency,2026-07-19T03:29:41Z,closed,true,2026-07-20T16:09:47Z,2026-07-20T16:09:47Z,https://github.com/webpack/webpack-cli/pull/4810
+webpack/webpack-cli,4945,docs: fix outdated CI badge URL in README,2026-12-26T03:23:51Z,closed,true,2026-12-26T08:56:44Z,2026-12-26T08:56:44Z,https://github.com/webpack/webpack-cli/pull/4945
+webpack/webpack-cli,4946,docs: fix version command usage in README,2026-12-26T03:26:50Z,closed,true,2026-12-26T08:56:27Z,2026-12-26T08:56:27Z,https://github.com/webpack/webpack-cli/pull/4946
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691

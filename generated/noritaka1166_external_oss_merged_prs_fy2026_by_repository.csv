@@ -2,6 +2,7 @@
 0xff-ai,0xff-ai/ael,2,2,0,false,,https://github.com/0xff-ai/ael
 adaltas,adaltas/node-csv,2,2,0,false,,https://github.com/adaltas/node-csv
 adaltas,adaltas/node-csv-docs,2,2,0,false,,https://github.com/adaltas/node-csv-docs
+appium,appium/appium,3,3,0,false,,https://github.com/appium/appium
 appium,appium/appium-android-driver,3,3,0,false,,https://github.com/appium/appium-android-driver
 appium,appium/appium-flutter-driver,1,1,0,false,,https://github.com/appium/appium-flutter-driver
 appium,appium/appium-xcuitest-driver,1,1,0,false,,https://github.com/appium/appium-xcuitest-driver
@@ -44,10 +45,11 @@ validatorjs,validatorjs/validator.js,2,0,2,false,,https://github.com/validatorjs
 vavkamil,vavkamil/awesome-bugbounty-tools,4,4,0,false,,https://github.com/vavkamil/awesome-bugbounty-tools
 vavkamil,vavkamil/awesome-vulnerable-apps,6,6,0,false,,https://github.com/vavkamil/awesome-vulnerable-apps
 vitest-dev,vitest-dev/eslint-plugin-vitest,2,2,0,false,,https://github.com/vitest-dev/eslint-plugin-vitest
+webdiscus,webdiscus/ansis,2,2,0,false,,https://github.com/webdiscus/ansis
 webdriverio,webdriverio/expect-webdriverio,2,2,0,false,,https://github.com/webdriverio/expect-webdriverio
 webdriverio,webdriverio/guinea-pig,1,1,0,false,,https://github.com/webdriverio/guinea-pig
 webdriverio,webdriverio/webdriverio,1,1,0,false,,https://github.com/webdriverio/webdriverio
-webpack,webpack/webpack-cli,1,1,0,false,,https://github.com/webpack/webpack-cli
+webpack,webpack/webpack-cli,3,3,0,false,,https://github.com/webpack/webpack-cli
 yargs,yargs/yargs,3,2,1,false,,https://github.com/yargs/yargs
 yoavbls,yoavbls/pretty-ts-errors,1,1,0,false,,https://github.com/yoavbls/pretty-ts-errors
 zenn-dev,zenn-dev/zenn-editor,6,6,0,false,,https://github.com/zenn-dev/zenn-editor
