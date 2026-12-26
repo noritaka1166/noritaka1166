@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **613** | 150 | 93 |
-| FY 2026 | **131** | 49 | 33 |
+| All time | **618** | 152 | 94 |
+| FY 2026 | **136** | 52 | 36 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
@@ -150,6 +150,8 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
 <summary><strong>Browse contributions by organization & repository</strong></summary>
 
 <!-- CONTRIBUTIONS:START -->
+- **0xff-ai**
+  - [ael](https://github.com/0xff-ai/ael/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **AppiumTestDistribution**
   - [appium-flutter-integration-driver](https://github.com/AppiumTestDistribution/appium-flutter-integration-driver/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **DefinitelyTyped**
@@ -365,6 +367,7 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [awesome-bugbounty-tools](https://github.com/vavkamil/awesome-bugbounty-tools/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [awesome-vulnerable-apps](https://github.com/vavkamil/awesome-vulnerable-apps/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **vitest-dev**
+  - [eslint-plugin-vitest](https://github.com/vitest-dev/eslint-plugin-vitest/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [vitest](https://github.com/vitest-dev/vitest/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **web-infra-dev**
   - [rspack](https://github.com/web-infra-dev/rspack/pulls?q=is%3Apr+author%3Anoritaka1166)
