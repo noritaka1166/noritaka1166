@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **626** | 152 | 94 |
-| FY 2026 | **144** | 54 | 37 |
+| All time | **632** | 153 | 95 |
+| FY 2026 | **150** | 55 | 38 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
@@ -312,6 +312,8 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [nvm](https://github.com/nvm-sh/nvm/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **open-cli-tools**
   - [concurrently](https://github.com/open-cli-tools/concurrently/pulls?q=is%3Apr+author%3Anoritaka1166)
+- **pillarjs**
+  - [iconv-lite](https://github.com/pillarjs/iconv-lite/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **plusone-masaki**
   - [csv-plus](https://github.com/plusone-masaki/csv-plus/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **pmndrs**
