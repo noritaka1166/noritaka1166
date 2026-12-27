@@ -2,7 +2,7 @@
 0xff-ai,0xff-ai/ael,2,2,0,false,,https://github.com/0xff-ai/ael
 adaltas,adaltas/node-csv,2,2,0,false,,https://github.com/adaltas/node-csv
 adaltas,adaltas/node-csv-docs,2,2,0,false,,https://github.com/adaltas/node-csv-docs
-appium,appium/appium,3,3,0,false,,https://github.com/appium/appium
+appium,appium/appium,4,4,0,false,,https://github.com/appium/appium
 appium,appium/appium-android-driver,3,3,0,false,,https://github.com/appium/appium-android-driver
 appium,appium/appium-flutter-driver,1,1,0,false,,https://github.com/appium/appium-flutter-driver
 appium,appium/appium-xcuitest-driver,1,1,0,false,,https://github.com/appium/appium-xcuitest-driver

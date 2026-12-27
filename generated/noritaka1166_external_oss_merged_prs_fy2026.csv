@@ -8,6 +8,7 @@ adaltas/node-csv-docs,153,chore(ci): update Node.js version to 24.x and upgrade 
 appium/appium,23394,docs(appium): update driver and plugin import examples for Appium 4,2026-12-26T03:14:06Z,closed,true,2026-12-26T07:39:08Z,2026-12-26T07:39:08Z,https://github.com/appium/appium/pull/23394
 appium/appium,23403,docs(appium): update outdated routes link in plugin development guide,2026-12-26T10:24:47Z,closed,true,2026-12-26T10:51:53Z,2026-12-26T10:51:53Z,https://github.com/appium/appium/pull/23403
 appium/appium,23404,chore: remove obsolete nightly bundle scripts,2026-12-26T11:05:04Z,closed,true,2026-12-26T11:09:36Z,2026-12-26T11:09:36Z,https://github.com/appium/appium/pull/23404
+appium/appium,23405,docs(appium): clarify ESM support for extension schema files,2026-12-26T11:54:27Z,closed,true,2026-12-26T20:45:41Z,2026-12-26T20:45:41Z,https://github.com/appium/appium/pull/23405
 appium/appium-android-driver,1067,chore: remove unused XML test dependencies,2026-06-27T14:46:38Z,closed,true,2026-06-27T15:14:32Z,2026-06-27T15:14:32Z,https://github.com/appium/appium-android-driver/pull/1067
 appium/appium-android-driver,1068,ci: use shared PR title workflow,2026-06-27T15:02:56Z,closed,true,2026-06-27T15:10:59Z,2026-06-27T15:10:59Z,https://github.com/appium/appium-android-driver/pull/1068
 appium/appium-android-driver,1069,chore: Fix Prettier formatting,2026-06-27T15:07:33Z,closed,true,2026-06-27T15:08:53Z,2026-06-27T15:08:53Z,https://github.com/appium/appium-android-driver/pull/1069
