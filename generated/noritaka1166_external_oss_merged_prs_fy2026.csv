@@ -3,6 +3,10 @@
 0xff-ai/ael,214,docs: replace outdated crate count with a role-based workspace description,2026-12-25T03:57:47Z,closed,true,2026-12-26T00:31:06Z,2026-12-26T00:31:06Z,https://github.com/0xff-ai/ael/pull/214
 adaltas/node-csv,487,chore: update GitHub Actions to use checkout@v6 and setup-node@v6,2026-06-13T05:54:23Z,closed,true,2026-06-13T12:01:38Z,2026-06-13T12:01:38Z,https://github.com/adaltas/node-csv/pull/487
 adaltas/node-csv,488,ci: use npm ci with ignored scripts,2026-06-13T06:59:58Z,closed,true,2026-09-23T09:23:13Z,2026-09-23T09:23:13Z,https://github.com/adaltas/node-csv/pull/488
+adaltas/node-csv,602,docs(stream-transform): fix installation instructions,2026-12-24T14:09:52Z,closed,true,2026-12-27T20:48:59Z,2026-12-27T20:48:59Z,https://github.com/adaltas/node-csv/pull/602
+adaltas/node-csv,603,docs: update development guides for current CI,2026-12-24T14:14:05Z,closed,true,2026-12-27T20:51:56Z,2026-12-27T20:51:56Z,https://github.com/adaltas/node-csv/pull/603
+adaltas/node-csv,604,docs: update build status badges,2026-12-24T14:17:27Z,closed,true,2026-12-27T20:44:37Z,2026-12-27T20:44:37Z,https://github.com/adaltas/node-csv/pull/604
+adaltas/node-csv,605,chore(csv-stringify): remove unused express dependency,2026-12-24T14:30:41Z,closed,true,2026-12-27T18:43:30Z,2026-12-27T18:43:30Z,https://github.com/adaltas/node-csv/pull/605
 adaltas/node-csv-docs,152,fix: correct typos in documentation and component names,2026-06-09T18:06:24Z,closed,true,2026-06-09T18:34:51Z,2026-06-09T18:34:51Z,https://github.com/adaltas/node-csv-docs/pull/152
 adaltas/node-csv-docs,153,chore(ci): update Node.js version to 24.x and upgrade action versions,2026-06-09T23:00:10Z,closed,true,2026-06-10T06:12:09Z,2026-06-10T06:12:09Z,https://github.com/adaltas/node-csv-docs/pull/153
 appium/appium,23394,docs(appium): update driver and plugin import examples for Appium 4,2026-12-26T03:14:06Z,closed,true,2026-12-26T07:39:08Z,2026-12-26T07:39:08Z,https://github.com/appium/appium/pull/23394
@@ -28,10 +32,14 @@ brianc/node-postgres,3713,chore: remove unused eslint-plugin-node,2026-07-21T05:
 brianc/node-postgres,3714,ci: run lint on Node.js 22,2026-07-21T05:28:29Z,closed,true,2026-08-11T06:18:50Z,2026-08-11T06:18:50Z,https://github.com/brianc/node-postgres/pull/3714
 brianc/node-postgres,3715,fix(lint): support TypeScript declaration merging,2026-07-21T05:42:47Z,closed,true,2026-07-21T15:38:21Z,2026-07-21T15:38:21Z,https://github.com/brianc/node-postgres/pull/3715
 brianc/node-postgres,3790,chore(pg-connection-string): remove unused istanbul dependency,2026-09-23T13:30:48Z,closed,true,2026-09-24T05:31:17Z,2026-09-24T05:31:17Z,https://github.com/brianc/node-postgres/pull/3790
+brianc/node-postgres,3791,chore(pg-query-stream): remove unused eslint-plugin-promise,2026-09-23T14:06:22Z,closed,true,2026-12-27T20:35:13Z,2026-12-27T20:35:13Z,https://github.com/brianc/node-postgres/pull/3791
+brianc/node-postgres,3792,chore(pg-pool): remove lodash dependency,2026-09-23T14:25:18Z,closed,true,2026-12-27T20:40:28Z,2026-12-27T20:40:28Z,https://github.com/brianc/node-postgres/pull/3792
 db-migrate/node-db-migrate,842,chore: fix typos,2025-08-29T15:22:28Z,closed,true,2026-10-08T22:00:04Z,2026-10-08T22:00:04Z,https://github.com/db-migrate/node-db-migrate/pull/842
 DefinitelyTyped/DefinitelyTyped,75150,chore: migrate husky to v9,2026-06-20T10:20:52Z,closed,true,2026-06-24T16:39:20Z,2026-06-24T16:39:20Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75150
 DefinitelyTyped/DefinitelyTyped,75151,Sync Japanese README with current docs,2026-06-20T11:37:29Z,closed,true,2026-06-24T16:42:28Z,2026-06-24T16:42:29Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75151
 digitaldemocracy2030/idobata,506,ci: チェックワークフローで npm ci を使用する,2026-07-21T03:39:14Z,closed,true,2026-12-21T06:44:09Z,2026-12-21T06:44:09Z,https://github.com/digitaldemocracy2030/idobata/pull/506
+digitaldemocracy2030/kouchou-ai,1348,chore: remove unused next-themes dependency from admin and public-viewer,2026-12-27T01:35:43Z,closed,true,2026-12-27T17:30:35Z,2026-12-27T17:30:35Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1348
+digitaldemocracy2030/kouchou-ai,1349,ci: trigger admin workflows when their own files change,2026-12-27T01:43:46Z,closed,true,2026-12-27T17:30:25Z,2026-12-27T17:30:25Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1349
 digitaldemocracy2030/polimoney,258,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:40:38Z,closed,true,2026-11-03T13:19:08Z,2026-11-03T13:19:08Z,https://github.com/digitaldemocracy2030/polimoney/pull/258
 digitaldemocracy2030/website,223,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:23:42Z,closed,true,2026-10-30T08:44:40Z,2026-10-30T08:44:41Z,https://github.com/digitaldemocracy2030/website/pull/223
 digitaldemocracy2030/website,250,fix: トップページの誤字とブロードリスニング本の発売時期の記載を修正,2026-12-26T14:34:09Z,closed,true,2026-12-27T16:11:16Z,2026-12-27T16:11:16Z,https://github.com/digitaldemocracy2030/website/pull/250
@@ -139,6 +147,7 @@ webdriverio/webdriverio,15307,chore: remove crowdin badge and related configurat
 webpack/webpack-cli,4810,chore: remove unused cross-env dependency,2026-07-19T03:29:41Z,closed,true,2026-07-20T16:09:47Z,2026-07-20T16:09:47Z,https://github.com/webpack/webpack-cli/pull/4810
 webpack/webpack-cli,4945,docs: fix outdated CI badge URL in README,2026-12-26T03:23:51Z,closed,true,2026-12-26T08:56:44Z,2026-12-26T08:56:44Z,https://github.com/webpack/webpack-cli/pull/4945
 webpack/webpack-cli,4946,docs: fix version command usage in README,2026-12-26T03:26:50Z,closed,true,2026-12-26T08:56:27Z,2026-12-26T08:56:27Z,https://github.com/webpack/webpack-cli/pull/4946
+webpack/webpack-sources,344,docs: correct updateHash caching behavior in CachedSource,2026-12-27T02:02:02Z,closed,true,2026-12-27T22:52:04Z,2026-12-27T22:52:04Z,https://github.com/webpack/webpack-sources/pull/344
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691
