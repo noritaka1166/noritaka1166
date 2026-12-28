@@ -34,6 +34,7 @@ brianc/node-postgres,3715,fix(lint): support TypeScript declaration merging,2026
 brianc/node-postgres,3790,chore(pg-connection-string): remove unused istanbul dependency,2026-09-23T13:30:48Z,closed,true,2026-09-24T05:31:17Z,2026-09-24T05:31:17Z,https://github.com/brianc/node-postgres/pull/3790
 brianc/node-postgres,3791,chore(pg-query-stream): remove unused eslint-plugin-promise,2026-09-23T14:06:22Z,closed,true,2026-12-27T20:35:13Z,2026-12-27T20:35:13Z,https://github.com/brianc/node-postgres/pull/3791
 brianc/node-postgres,3792,chore(pg-pool): remove lodash dependency,2026-09-23T14:25:18Z,closed,true,2026-12-27T20:40:28Z,2026-12-27T20:40:28Z,https://github.com/brianc/node-postgres/pull/3792
+brianc/node-postgres,3793,chore(pg-pool): remove unused bluebird dev dependency,2026-09-23T14:39:24Z,closed,true,2026-12-28T02:22:13Z,2026-12-28T02:22:13Z,https://github.com/brianc/node-postgres/pull/3793
 db-migrate/node-db-migrate,842,chore: fix typos,2025-08-29T15:22:28Z,closed,true,2026-10-08T22:00:04Z,2026-10-08T22:00:04Z,https://github.com/db-migrate/node-db-migrate/pull/842
 DefinitelyTyped/DefinitelyTyped,75150,chore: migrate husky to v9,2026-06-20T10:20:52Z,closed,true,2026-06-24T16:39:20Z,2026-06-24T16:39:20Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75150
 DefinitelyTyped/DefinitelyTyped,75151,Sync Japanese README with current docs,2026-06-20T11:37:29Z,closed,true,2026-06-24T16:42:28Z,2026-06-24T16:42:29Z,https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75151
@@ -61,6 +62,8 @@ microsoft/playwright.dev,2060,docs: update Twitter links to X,2026-06-21T04:34:0
 microsoft/vscode-eslint,2032,refactor: replace substr with slice & use startsWith and endsWith,2025-06-28T09:07:51Z,closed,true,2026-10-16T16:07:04Z,2026-10-16T16:07:04Z,https://github.com/microsoft/vscode-eslint/pull/2032
 mswjs/playwright,50,docs: fix typo in fixture comment,2026-06-20T04:52:50Z,closed,true,2026-06-21T08:48:32Z,2026-06-21T08:48:32Z,https://github.com/mswjs/playwright/pull/50
 mylesmmurphy/prettify-ts,95,chore: update deprecated VS Code TypeScript settings,2026-10-17T09:25:55Z,closed,true,2026-10-17T15:57:29Z,2026-10-17T15:57:29Z,https://github.com/mylesmmurphy/prettify-ts/pull/95
+nvm-sh/nvm,4071,[readme] fix custom NVM_DIR installation example,2026-12-27T10:25:10Z,closed,true,2026-12-28T05:10:53Z,2026-12-28T05:10:54Z,https://github.com/nvm-sh/nvm/pull/4071
+nvm-sh/nvm,4072,[docs] fix outdated function references in AGENTS.md,2026-12-27T10:32:22Z,closed,true,2026-12-28T05:39:04Z,2026-12-28T05:39:04Z,https://github.com/nvm-sh/nvm/pull/4072
 open-cli-tools/concurrently,701,docs: update Git hooks tool in contributing guide,2026-12-20T05:37:59Z,closed,true,2026-12-20T13:07:38Z,2026-12-20T13:07:38Z,https://github.com/open-cli-tools/concurrently/pull/701
 open-cli-tools/concurrently,703,docs: document exponential restart delay,2026-12-20T05:52:29Z,closed,true,2026-12-21T01:58:35Z,2026-12-21T01:58:36Z,https://github.com/open-cli-tools/concurrently/pull/703
 pillarjs/iconv-lite,522,docs: fix Web Streams example by encoding strings before passing them to Response,2026-12-27T13:10:40Z,closed,true,2026-12-27T16:48:41Z,2026-12-27T16:48:41Z,https://github.com/pillarjs/iconv-lite/pull/522
@@ -74,6 +77,7 @@ redhat-developer/vscode-yaml,1288,chore: remove unused vscode-nls dependency,202
 redhat-developer/yaml-language-server,1351,chore: remove unused mocha-lcov-reporter dependency,2026-10-02T17:03:28Z,closed,true,2026-10-02T21:19:12Z,2026-10-02T21:19:12Z,https://github.com/redhat-developer/yaml-language-server/pull/1351
 redhat-developer/yaml-language-server,1356,"fix: correct typos in comments, test descriptions, and parameter name",2026-10-03T03:19:07Z,closed,true,2026-12-21T14:31:25Z,2026-12-21T14:31:25Z,https://github.com/redhat-developer/yaml-language-server/pull/1356
 redhat-developer/yaml-language-server,1357,chore: remove redundant direct dependency on @typescript-eslint/parser,2026-10-03T03:32:32Z,closed,true,2026-10-07T22:58:50Z,2026-10-07T22:58:50Z,https://github.com/redhat-developer/yaml-language-server/pull/1357
+secretlint/secretlint,1918,docs(contributing): update build instructions and default branch name,2026-12-27T17:18:10Z,closed,true,2026-12-28T03:04:18Z,2026-12-28T03:04:18Z,https://github.com/secretlint/secretlint/pull/1918
 SeleniumHQ/seleniumhq.github.io,2661,Replace Twitter icon with X,2026-06-13T23:42:47Z,closed,true,2026-06-15T04:26:46Z,2026-06-15T04:26:46Z,https://github.com/SeleniumHQ/seleniumhq.github.io/pull/2661
 SeleniumHQ/seleniumhq.github.io,2662,fix: correct typos in history documentation,2026-06-20T12:24:50Z,closed,true,2026-06-22T08:58:38Z,2026-06-22T08:58:39Z,https://github.com/SeleniumHQ/seleniumhq.github.io/pull/2662
 SeleniumHQ/seleniumhq.github.io,2663,"fix: correct typo in ""Downloading a file"" section across multiple language documentation files",2026-06-20T12:58:36Z,closed,true,2026-06-22T08:56:10Z,2026-06-22T08:56:10Z,https://github.com/SeleniumHQ/seleniumhq.github.io/pull/2663
@@ -148,6 +152,7 @@ webpack/webpack-cli,4810,chore: remove unused cross-env dependency,2026-07-19T03
 webpack/webpack-cli,4945,docs: fix outdated CI badge URL in README,2026-12-26T03:23:51Z,closed,true,2026-12-26T08:56:44Z,2026-12-26T08:56:44Z,https://github.com/webpack/webpack-cli/pull/4945
 webpack/webpack-cli,4946,docs: fix version command usage in README,2026-12-26T03:26:50Z,closed,true,2026-12-26T08:56:27Z,2026-12-26T08:56:27Z,https://github.com/webpack/webpack-cli/pull/4946
 webpack/webpack-sources,344,docs: correct updateHash caching behavior in CachedSource,2026-12-27T02:02:02Z,closed,true,2026-12-27T22:52:04Z,2026-12-27T22:52:04Z,https://github.com/webpack/webpack-sources/pull/344
+webpack/webpack-sources,345,docs: update outdated benchmark runner and workflow references,2026-12-27T02:05:52Z,closed,true,2026-12-28T01:43:20Z,2026-12-28T01:43:20Z,https://github.com/webpack/webpack-sources/pull/345
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691
