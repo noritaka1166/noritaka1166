@@ -27,6 +27,7 @@ bcomnes/npm-run-all2,280,docs: update contributing commands,2026-12-21T19:24:32Z
 biomejs/biome-vscode,1171,refactor: simplify command subscription registration,2026-09-28T15:19:40Z,closed,true,2026-10-07T16:33:51Z,2026-10-07T16:33:51Z,https://github.com/biomejs/biome-vscode/pull/1171
 biomejs/website,4586,chore(deps): remove unused rehype-autolink-headings,2026-09-28T13:05:46Z,closed,true,2026-09-28T17:19:07Z,2026-09-28T17:19:07Z,https://github.com/biomejs/website/pull/4586
 biomejs/website,4589,chore: remove unused remark-toc dependency,2026-09-29T15:48:44Z,closed,true,2026-09-29T16:11:21Z,2026-09-29T16:11:21Z,https://github.com/biomejs/website/pull/4589
+biomejs/website,4885,fix(ci): pass GitHub token via environment variable instead of CLI argument,2026-12-29T02:58:15Z,closed,true,2026-12-29T04:13:34Z,2026-12-29T04:13:34Z,https://github.com/biomejs/website/pull/4885
 brianc/node-pg-copy-streams,174,docs: clarify pool.query cannot be used with pg-copy-streams,2026-07-19T17:55:17Z,closed,true,2026-07-20T17:20:59Z,2026-07-20T17:20:59Z,https://github.com/brianc/node-pg-copy-streams/pull/174
 brianc/node-postgres,3713,chore: remove unused eslint-plugin-node,2026-07-21T05:16:37Z,closed,true,2026-08-11T07:30:39Z,2026-08-11T07:30:39Z,https://github.com/brianc/node-postgres/pull/3713
 brianc/node-postgres,3714,ci: run lint on Node.js 22,2026-07-21T05:28:29Z,closed,true,2026-08-11T06:18:50Z,2026-08-11T06:18:50Z,https://github.com/brianc/node-postgres/pull/3714
@@ -58,6 +59,11 @@ jest-community/jest-extended,967,docs: fix typo in contributing guide,2026-09-21
 jest-community/jest-extended,968,chore(website): update Twitter links to X,2026-09-21T09:39:35Z,closed,true,2026-09-21T17:16:24Z,2026-09-21T17:16:24Z,https://github.com/jest-community/jest-extended/pull/968
 jest-community/jest-extended,976,fix: support BigInt in toBeInteger,2026-10-18T05:05:39Z,closed,true,2026-11-09T02:16:04Z,2026-11-09T02:16:04Z,https://github.com/jest-community/jest-extended/pull/976
 jest-community/jest-extended,978,fix: exclude negative infinity from toBeNegative,2026-10-18T05:45:25Z,closed,true,2026-11-08T21:15:27Z,2026-11-08T21:15:27Z,https://github.com/jest-community/jest-extended/pull/978
+jest-community/jest-extended,1062,fix(types): allow bigint bounds in toBeWithin,2026-12-27T07:34:12Z,closed,true,2026-12-29T04:25:00Z,2026-12-29T04:25:00Z,https://github.com/jest-community/jest-extended/pull/1062
+jest-community/jest-extended,1063,fix: use the correct default amount for bigint in toChangeBy,2026-12-27T07:40:48Z,closed,true,2026-12-29T04:28:27Z,2026-12-29T04:28:27Z,https://github.com/jest-community/jest-extended/pull/1063
+jest-community/jest-extended,1064,fix: handle non-array inputs in toBeInRange,2026-12-27T07:46:10Z,closed,true,2026-12-29T04:20:23Z,2026-12-29T04:20:23Z,https://github.com/jest-community/jest-extended/pull/1064
+jest-community/jest-extended,1065,docs: correct toBeNumber JSDoc and document toBeBigInt,2026-12-27T07:53:29Z,closed,true,2026-12-29T04:18:36Z,2026-12-29T04:18:36Z,https://github.com/jest-community/jest-extended/pull/1065
+jest-community/jest-extended,1066,docs: fix broken anchor links for function matchers,2026-12-27T08:03:59Z,closed,true,2026-12-29T04:17:35Z,2026-12-29T04:17:35Z,https://github.com/jest-community/jest-extended/pull/1066
 jestjs/jest,16472,docs: update Twitter links and branding to X,2026-09-28T12:34:17Z,closed,true,2026-12-25T11:51:48Z,2026-12-25T11:51:48Z,https://github.com/jestjs/jest/pull/16472
 meta/lexical,8693,[lexical] Chore: Remove unused tmp dependency,2026-06-13T15:24:28Z,closed,true,2026-06-13T15:52:35Z,2026-06-13T15:52:35Z,https://github.com/meta/lexical/pull/8693
 microsoft/playwright.dev,2060,docs: update Twitter links to X,2026-06-21T04:34:03Z,closed,true,2026-06-22T14:59:00Z,2026-06-22T14:59:00Z,https://github.com/microsoft/playwright.dev/pull/2060
@@ -144,6 +150,9 @@ vavkamil/awesome-vulnerable-apps,54,docs: add DVMCP to vulnerable applications l
 vavkamil/awesome-vulnerable-apps,55,docs: add OWASP Security Shepherd to OWASP Top 10 list,2026-10-06T15:48:03Z,closed,true,2026-10-14T11:00:21Z,2026-10-14T11:00:22Z,https://github.com/vavkamil/awesome-vulnerable-apps/pull/55
 vitest-dev/eslint-plugin-vitest,966,docs: clarify maxNumberOfTopLevelDescribes option,2026-09-23T15:05:40Z,closed,true,2026-12-25T09:42:05Z,2026-12-25T09:42:05Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/966
 vitest-dev/eslint-plugin-vitest,967,chore: remove unused tsx devDependency,2026-09-23T15:32:35Z,closed,true,2026-12-25T09:41:30Z,2026-12-25T09:41:30Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/967
+vitest-dev/eslint-plugin-vitest,1015,docs(consistent-test-filename): correct the default pattern description,2026-12-25T11:29:31Z,closed,true,2026-12-29T06:46:19Z,2026-12-29T06:46:20Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/1015
+vitest-dev/eslint-plugin-vitest,1016,docs: clarify ESLint version requirements for configuration examples,2026-12-25T11:32:20Z,closed,true,2026-12-29T06:44:11Z,2026-12-29T06:44:11Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/1016
+vitest-dev/eslint-plugin-vitest,1017,docs(hoisted-apis-on-top): fix vi.unmock usage in examples,2026-12-25T11:35:16Z,closed,true,2026-12-29T06:41:02Z,2026-12-29T06:41:02Z,https://github.com/vitest-dev/eslint-plugin-vitest/pull/1017
 webdiscus/ansis,57,docs(contributing): fix outdated project references and typo,2026-12-26T07:37:06Z,closed,true,2026-12-26T11:35:06Z,2026-12-26T11:35:06Z,https://github.com/webdiscus/ansis/pull/57
 webdiscus/ansis,58,docs(readme): fix broken internal links,2026-12-26T07:41:12Z,closed,true,2026-12-26T11:32:53Z,2026-12-26T11:32:54Z,https://github.com/webdiscus/ansis/pull/58
 webdriverio/expect-webdriverio,2120,chore: remove shelljs dependency,2026-06-13T16:28:25Z,closed,true,2026-06-14T12:16:54Z,2026-06-14T12:16:54Z,https://github.com/webdriverio/expect-webdriverio/pull/2120

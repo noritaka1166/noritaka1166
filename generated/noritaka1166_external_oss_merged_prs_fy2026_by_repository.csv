@@ -9,7 +9,7 @@ appium,appium/appium-xcuitest-driver,1,1,0,false,,https://github.com/appium/appi
 azu,azu/promises-book,1,1,0,false,,https://github.com/azu/promises-book
 bcomnes,bcomnes/npm-run-all2,5,5,0,false,,https://github.com/bcomnes/npm-run-all2
 biomejs,biomejs/biome-vscode,1,1,0,false,,https://github.com/biomejs/biome-vscode
-biomejs,biomejs/website,2,2,0,false,,https://github.com/biomejs/website
+biomejs,biomejs/website,3,3,0,false,,https://github.com/biomejs/website
 brianc,brianc/node-pg-copy-streams,1,1,0,false,,https://github.com/brianc/node-pg-copy-streams
 brianc,brianc/node-postgres,7,7,0,false,,https://github.com/brianc/node-postgres
 db-migrate,db-migrate/node-db-migrate,1,0,1,false,,https://github.com/db-migrate/node-db-migrate
@@ -24,7 +24,7 @@ expressjs,expressjs/multer,1,0,1,false,,https://github.com/expressjs/multer
 faker-js,faker-js/faker,1,1,0,false,,https://github.com/faker-js/faker
 jest-community,jest-community/awesome-jest,1,1,0,false,,https://github.com/jest-community/awesome-jest
 jest-community,jest-community/eslint-plugin-jest,2,2,0,false,,https://github.com/jest-community/eslint-plugin-jest
-jest-community,jest-community/jest-extended,4,4,0,false,,https://github.com/jest-community/jest-extended
+jest-community,jest-community/jest-extended,9,9,0,false,,https://github.com/jest-community/jest-extended
 jestjs,jestjs/jest,1,1,0,false,,https://github.com/jestjs/jest
 meta,meta/lexical,1,1,0,false,,https://github.com/meta/lexical
 microsoft,microsoft/playwright.dev,1,1,0,false,,https://github.com/microsoft/playwright.dev
@@ -48,7 +48,7 @@ usernamehw,usernamehw/vscode-error-lens,2,2,0,true,phindle/error-lens,https://gi
 validatorjs,validatorjs/validator.js,2,0,2,false,,https://github.com/validatorjs/validator.js
 vavkamil,vavkamil/awesome-bugbounty-tools,4,4,0,false,,https://github.com/vavkamil/awesome-bugbounty-tools
 vavkamil,vavkamil/awesome-vulnerable-apps,6,6,0,false,,https://github.com/vavkamil/awesome-vulnerable-apps
-vitest-dev,vitest-dev/eslint-plugin-vitest,2,2,0,false,,https://github.com/vitest-dev/eslint-plugin-vitest
+vitest-dev,vitest-dev/eslint-plugin-vitest,5,5,0,false,,https://github.com/vitest-dev/eslint-plugin-vitest
 webdiscus,webdiscus/ansis,2,2,0,false,,https://github.com/webdiscus/ansis
 webdriverio,webdriverio/expect-webdriverio,2,2,0,false,,https://github.com/webdriverio/expect-webdriverio
 webdriverio,webdriverio/guinea-pig,1,1,0,false,,https://github.com/webdriverio/guinea-pig
