@@ -16,6 +16,7 @@ appium/appium,23405,docs(appium): clarify ESM support for extension schema files
 appium/appium-android-driver,1067,chore: remove unused XML test dependencies,2026-06-27T14:46:38Z,closed,true,2026-06-27T15:14:32Z,2026-06-27T15:14:32Z,https://github.com/appium/appium-android-driver/pull/1067
 appium/appium-android-driver,1068,ci: use shared PR title workflow,2026-06-27T15:02:56Z,closed,true,2026-06-27T15:10:59Z,2026-06-27T15:10:59Z,https://github.com/appium/appium-android-driver/pull/1068
 appium/appium-android-driver,1069,chore: Fix Prettier formatting,2026-06-27T15:07:33Z,closed,true,2026-06-27T15:08:53Z,2026-06-27T15:08:53Z,https://github.com/appium/appium-android-driver/pull/1069
+appium/appium-chromium-driver,501,chore: remove unused @appium/support dependency,2026-12-29T13:00:39Z,closed,true,2026-12-29T16:23:03Z,2026-12-29T16:23:03Z,https://github.com/appium/appium-chromium-driver/pull/501
 appium/appium-flutter-driver,899,chore(finder): remove obsolete @types/expect,2026-07-21T15:31:10Z,closed,true,2026-07-22T03:03:23Z,2026-07-22T03:03:23Z,https://github.com/appium/appium-flutter-driver/pull/899
 appium/appium-xcuitest-driver,2892,chore(deps-dev): remove unused mocha-junit-reporter,2026-06-28T13:34:59Z,closed,true,2026-06-29T08:02:33Z,2026-06-29T08:02:33Z,https://github.com/appium/appium-xcuitest-driver/pull/2892
 azu/promises-book,389,chore: 日本語ドキュメントの誤字脱字を修正,2026-10-20T12:38:48Z,closed,true,2026-10-26T23:53:12Z,2026-10-26T23:53:12Z,https://github.com/azu/promises-book/pull/389
@@ -27,6 +28,7 @@ bcomnes/npm-run-all2,280,docs: update contributing commands,2026-12-21T19:24:32Z
 biomejs/biome-vscode,1171,refactor: simplify command subscription registration,2026-09-28T15:19:40Z,closed,true,2026-10-07T16:33:51Z,2026-10-07T16:33:51Z,https://github.com/biomejs/biome-vscode/pull/1171
 biomejs/website,4586,chore(deps): remove unused rehype-autolink-headings,2026-09-28T13:05:46Z,closed,true,2026-09-28T17:19:07Z,2026-09-28T17:19:07Z,https://github.com/biomejs/website/pull/4586
 biomejs/website,4589,chore: remove unused remark-toc dependency,2026-09-29T15:48:44Z,closed,true,2026-09-29T16:11:21Z,2026-09-29T16:11:21Z,https://github.com/biomejs/website/pull/4589
+biomejs/website,4884,chore: remove unused vite-plugin-svgr dependency,2026-12-28T15:31:46Z,closed,true,2026-12-29T15:54:28Z,2026-12-29T15:54:28Z,https://github.com/biomejs/website/pull/4884
 biomejs/website,4885,fix(ci): pass GitHub token via environment variable instead of CLI argument,2026-12-29T02:58:15Z,closed,true,2026-12-29T04:13:34Z,2026-12-29T04:13:34Z,https://github.com/biomejs/website/pull/4885
 brianc/node-pg-copy-streams,174,docs: clarify pool.query cannot be used with pg-copy-streams,2026-07-19T17:55:17Z,closed,true,2026-07-20T17:20:59Z,2026-07-20T17:20:59Z,https://github.com/brianc/node-pg-copy-streams/pull/174
 brianc/node-postgres,3713,chore: remove unused eslint-plugin-node,2026-07-21T05:16:37Z,closed,true,2026-08-11T07:30:39Z,2026-08-11T07:30:39Z,https://github.com/brianc/node-postgres/pull/3713
