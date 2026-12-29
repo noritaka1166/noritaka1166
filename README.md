@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **654** | 153 | 95 |
-| FY 2026 | **172** | 59 | 40 |
+| All time | **659** | 154 | 95 |
+| FY 2026 | **177** | 60 | 40 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
 
@@ -188,6 +188,7 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [appium-adb](https://github.com/appium/appium-adb/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium-android-driver](https://github.com/appium/appium-android-driver/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium-chromedriver](https://github.com/appium/appium-chromedriver/pulls?q=is%3Apr+author%3Anoritaka1166)
+  - [appium-chromium-driver](https://github.com/appium/appium-chromium-driver/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium-espresso-driver](https://github.com/appium/appium-espresso-driver/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium-flutter-driver](https://github.com/appium/appium-flutter-driver/pulls?q=is%3Apr+author%3Anoritaka1166)
   - [appium-inspector](https://github.com/appium/appium-inspector/pulls?q=is%3Apr+author%3Anoritaka1166)
