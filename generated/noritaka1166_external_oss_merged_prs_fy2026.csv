@@ -47,6 +47,8 @@ digitaldemocracy2030/website,250,fix: トップページの誤字とブロード
 digitaldemocracy2030/website,251,fix: PWAのお知らせショートカットのリンク先を /news/ から /topics/ に修正,2026-12-26T14:38:19Z,closed,true,2026-12-27T16:11:27Z,2026-12-27T16:11:27Z,https://github.com/digitaldemocracy2030/website/pull/251
 dougle/aws-vpn-tab-close,7,Add Japanese authentication message support in content.js,2025-04-19T06:15:08Z,closed,true,2026-08-21T09:29:21Z,2026-08-21T09:29:21Z,https://github.com/dougle/aws-vpn-tab-close/pull/7
 expressjs/express,7494,build(deps-dev): bump supertest from 6.3.0 to 7.3.0,2026-09-29T16:50:10Z,closed,true,2026-10-09T15:54:31Z,2026-10-09T15:54:31Z,https://github.com/expressjs/express/pull/7494
+expressjs/express,7668,"docs: fix and lint JSDoc, and fix outdated comments",2026-12-25T18:26:38Z,closed,true,2026-12-29T00:36:13Z,2026-12-29T00:36:13Z,https://github.com/expressjs/express/pull/7668
+expressjs/express,7670,docs: remove unnecessary Redis setup instructions from session example,2026-12-25T18:33:28Z,closed,true,2026-12-29T00:04:33Z,2026-12-29T00:04:34Z,https://github.com/expressjs/express/pull/7670
 expressjs/multer,1354,docs: add Japanese translation to README,2025-08-09T15:54:41Z,closed,true,2026-08-25T11:24:47Z,2026-08-25T11:24:47Z,https://github.com/expressjs/multer/pull/1354
 faker-js/faker,3922,feat(locale): add 060 Japanese mobile phone number formats,2026-06-28T14:09:45Z,closed,true,2026-06-30T21:17:01Z,2026-06-30T21:17:01Z,https://github.com/faker-js/faker/pull/3922
 jest-community/awesome-jest,147,chore: remove deprecated and broken links,2026-09-21T13:22:25Z,closed,true,2026-09-21T18:25:40Z,2026-09-21T18:25:41Z,https://github.com/jest-community/awesome-jest/pull/147
