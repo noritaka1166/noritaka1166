@@ -25,6 +25,7 @@ appium/appium-flutter-driver,899,chore(finder): remove obsolete @types/expect,20
 appium/appium-mac2-driver,491,docs: fix extra parenthesis in C# example,2026-12-30T04:31:50Z,closed,true,2026-12-30T04:44:01Z,2026-12-30T04:44:01Z,https://github.com/appium/appium-mac2-driver/pull/491
 appium/appium-mac2-driver,492,docs: correct default ChromeDriver directory,2026-12-30T04:45:53Z,closed,true,2026-12-30T07:28:00Z,2026-12-30T07:28:00Z,https://github.com/appium/appium-mac2-driver/pull/492
 appium/appium-xcuitest-driver,2892,chore(deps-dev): remove unused mocha-junit-reporter,2026-06-28T13:34:59Z,closed,true,2026-06-29T08:02:33Z,2026-06-29T08:02:33Z,https://github.com/appium/appium-xcuitest-driver/pull/2892
+appium/appium-xcuitest-driver,3239,docs: fix development command in contributing guide,2026-12-30T12:18:08Z,closed,true,2026-12-30T12:50:28Z,2026-12-30T12:50:28Z,https://github.com/appium/appium-xcuitest-driver/pull/3239
 azu/promises-book,389,chore: 日本語ドキュメントの誤字脱字を修正,2026-10-20T12:38:48Z,closed,true,2026-10-26T23:53:12Z,2026-10-26T23:53:12Z,https://github.com/azu/promises-book/pull/389
 bcomnes/npm-run-all2,232,fix: update Node.js version requirements,2026-06-07T10:40:47Z,closed,true,2026-06-12T18:10:03Z,2026-06-12T18:10:03Z,https://github.com/bcomnes/npm-run-all2/pull/232
 bcomnes/npm-run-all2,237,chore: update schema version in .knip.jsonc to v6,2026-06-13T03:12:49Z,closed,true,2026-06-21T17:06:54Z,2026-06-21T17:06:54Z,https://github.com/bcomnes/npm-run-all2/pull/237
