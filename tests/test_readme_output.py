@@ -62,6 +62,22 @@ class ReadmeTests(unittest.TestCase):
         result = readme.render_impact(entries, now)
         self.assertIn("| All time | **4** | 3 | 2 |", result)
         self.assertIn("| FY 2026 | **3** | 2 | 1 |", result)
+        self.assertIn("| FY 2025 | **1** | 1 | 1 |", result)
+
+    def test_dashboard_shows_contributing_years_in_descending_order(self):
+        now = readme.timestamp("2026-06-01T00:00:00Z")
+        entries = [
+            ("old/lib", readme.timestamp("2025-06-01T00:00:00Z")),
+            ("new/lib", readme.timestamp("2027-04-01T00:00:00Z")),
+            ("new/app", readme.timestamp("2027-04-02T00:00:00Z")),
+        ]
+        result = readme.render_impact(entries, now)
+        self.assertIn("| FY 2027 | **2** | 2 | 1 |", result)
+        self.assertIn("| FY 2026 | **0** | 0 | 0 |", result)
+        self.assertIn("| FY 2025 | **1** | 1 | 1 |", result)
+        self.assertLess(result.index("FY 2027"), result.index("FY 2026"))
+        self.assertLess(result.index("FY 2026"), result.index("FY 2025"))
+        self.assertNotIn("FY 2024", result)
 
     def test_replace_only_generated_section_and_repeat(self):
         with tempfile.TemporaryDirectory() as folder:

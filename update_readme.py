@@ -6,7 +6,7 @@ from datetime import datetime
 
 import requests
 
-from scripts.collect_external_oss_prs import JST, current_fy, fiscal_bounds, timestamp
+from scripts.collect_external_oss_prs import JST, current_fy, timestamp
 
 # 設定
 GITHUB_TOKEN = os.getenv("GH_TOKEN")
@@ -127,9 +127,10 @@ def fetch_contributions():
 
 
 def render_impact(contributions, now):
-    year = current_fy(now)
-    start, end = fiscal_bounds(year)
-    annual = [(repo, date) for repo, date in contributions if start <= date < end]
+    annual = defaultdict(list)
+    for repo, date in contributions:
+        annual[current_fy(date)].append((repo, date))
+    annual.setdefault(current_fy(now), [])
 
     def row(label, entries):
         repos = {repo for repo, _ in entries}
@@ -143,7 +144,7 @@ def render_impact(contributions, now):
             "| Period | Merged PRs | Repositories | Owners |",
             "| :--- | ---: | ---: | ---: |",
             row("All time", contributions),
-            row(f"FY {year}", annual),
+            *(row(f"FY {year}", annual[year]) for year in sorted(annual, reverse=True)),
             "",
             "<sub>Public repositories owned by others · FY starts April 1 (JST)</sub>",
             "",
