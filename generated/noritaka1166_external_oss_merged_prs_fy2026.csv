@@ -18,7 +18,9 @@ appium/appium-android-driver,1068,ci: use shared PR title workflow,2026-06-27T15
 appium/appium-android-driver,1069,chore: Fix Prettier formatting,2026-06-27T15:07:33Z,closed,true,2026-06-27T15:08:53Z,2026-06-27T15:08:53Z,https://github.com/appium/appium-android-driver/pull/1069
 appium/appium-chromium-driver,501,chore: remove unused @appium/support dependency,2026-12-29T13:00:39Z,closed,true,2026-12-29T16:23:03Z,2026-12-29T16:23:03Z,https://github.com/appium/appium-chromium-driver/pull/501
 appium/appium-espresso-driver,1318,docs: correct adb device status in getting started guide,2026-12-29T13:27:11Z,closed,true,2026-12-29T21:35:30Z,2026-12-29T21:35:30Z,https://github.com/appium/appium-espresso-driver/pull/1318
+appium/appium-espresso-driver,1320,ci: remove unused mjpeg-consumer installation,2026-12-30T02:06:22Z,closed,true,2026-12-30T04:43:39Z,2026-12-30T04:43:39Z,https://github.com/appium/appium-espresso-driver/pull/1320
 appium/appium-flutter-driver,899,chore(finder): remove obsolete @types/expect,2026-07-21T15:31:10Z,closed,true,2026-07-22T03:03:23Z,2026-07-22T03:03:23Z,https://github.com/appium/appium-flutter-driver/pull/899
+appium/appium-mac2-driver,491,docs: fix extra parenthesis in C# example,2026-12-30T04:31:50Z,closed,true,2026-12-30T04:44:01Z,2026-12-30T04:44:01Z,https://github.com/appium/appium-mac2-driver/pull/491
 appium/appium-xcuitest-driver,2892,chore(deps-dev): remove unused mocha-junit-reporter,2026-06-28T13:34:59Z,closed,true,2026-06-29T08:02:33Z,2026-06-29T08:02:33Z,https://github.com/appium/appium-xcuitest-driver/pull/2892
 azu/promises-book,389,chore: 日本語ドキュメントの誤字脱字を修正,2026-10-20T12:38:48Z,closed,true,2026-10-26T23:53:12Z,2026-10-26T23:53:12Z,https://github.com/azu/promises-book/pull/389
 bcomnes/npm-run-all2,232,fix: update Node.js version requirements,2026-06-07T10:40:47Z,closed,true,2026-06-12T18:10:03Z,2026-06-12T18:10:03Z,https://github.com/bcomnes/npm-run-all2/pull/232
@@ -168,6 +170,7 @@ webpack/webpack-cli,4945,docs: fix outdated CI badge URL in README,2026-12-26T03
 webpack/webpack-cli,4946,docs: fix version command usage in README,2026-12-26T03:26:50Z,closed,true,2026-12-26T08:56:27Z,2026-12-26T08:56:27Z,https://github.com/webpack/webpack-cli/pull/4946
 webpack/webpack-sources,344,docs: correct updateHash caching behavior in CachedSource,2026-12-27T02:02:02Z,closed,true,2026-12-27T22:52:04Z,2026-12-27T22:52:04Z,https://github.com/webpack/webpack-sources/pull/344
 webpack/webpack-sources,345,docs: update outdated benchmark runner and workflow references,2026-12-27T02:05:52Z,closed,true,2026-12-28T01:43:20Z,2026-12-28T01:43:20Z,https://github.com/webpack/webpack-sources/pull/345
+wojtekmaj/react-pdf,2198,Remove obsolete React matrix reference from unit test step,2026-12-27T10:00:22Z,closed,true,2026-12-30T02:14:52Z,2026-12-30T02:14:52Z,https://github.com/wojtekmaj/react-pdf/pull/2198
 yargs/yargs,2492,chore: fix typos,2025-10-09T16:45:45Z,closed,true,2026-06-26T04:46:05Z,2026-06-26T04:46:05Z,https://github.com/yargs/yargs/pull/2492
 yargs/yargs,2685,docs: declare VERBOSE_LEVEL in count example,2026-12-20T07:38:17Z,closed,true,2026-12-20T07:45:49Z,2026-12-20T07:45:49Z,https://github.com/yargs/yargs/pull/2685
 yargs/yargs,2691,docs: fix CommonJS imports in examples,2026-12-22T14:43:42Z,closed,true,2026-12-22T19:24:44Z,2026-12-22T19:24:44Z,https://github.com/yargs/yargs/pull/2691
