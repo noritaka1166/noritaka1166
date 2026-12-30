@@ -17,10 +17,13 @@ appium/appium-android-driver,1067,chore: remove unused XML test dependencies,202
 appium/appium-android-driver,1068,ci: use shared PR title workflow,2026-06-27T15:02:56Z,closed,true,2026-06-27T15:10:59Z,2026-06-27T15:10:59Z,https://github.com/appium/appium-android-driver/pull/1068
 appium/appium-android-driver,1069,chore: Fix Prettier formatting,2026-06-27T15:07:33Z,closed,true,2026-06-27T15:08:53Z,2026-06-27T15:08:53Z,https://github.com/appium/appium-android-driver/pull/1069
 appium/appium-chromium-driver,501,chore: remove unused @appium/support dependency,2026-12-29T13:00:39Z,closed,true,2026-12-29T16:23:03Z,2026-12-29T16:23:03Z,https://github.com/appium/appium-chromium-driver/pull/501
+appium/appium-chromium-driver,502,docs: update Microsoft Edge browserName examples,2026-12-29T19:45:17Z,closed,true,2026-12-30T08:52:58Z,2026-12-30T08:52:58Z,https://github.com/appium/appium-chromium-driver/pull/502
+appium/appium-chromium-driver,506,fix: select Edge in E2E tests without a custom binary,2026-12-30T09:22:31Z,closed,true,2026-12-30T09:37:12Z,2026-12-30T09:37:12Z,https://github.com/appium/appium-chromium-driver/pull/506
 appium/appium-espresso-driver,1318,docs: correct adb device status in getting started guide,2026-12-29T13:27:11Z,closed,true,2026-12-29T21:35:30Z,2026-12-29T21:35:30Z,https://github.com/appium/appium-espresso-driver/pull/1318
 appium/appium-espresso-driver,1320,ci: remove unused mjpeg-consumer installation,2026-12-30T02:06:22Z,closed,true,2026-12-30T04:43:39Z,2026-12-30T04:43:39Z,https://github.com/appium/appium-espresso-driver/pull/1320
 appium/appium-flutter-driver,899,chore(finder): remove obsolete @types/expect,2026-07-21T15:31:10Z,closed,true,2026-07-22T03:03:23Z,2026-07-22T03:03:23Z,https://github.com/appium/appium-flutter-driver/pull/899
 appium/appium-mac2-driver,491,docs: fix extra parenthesis in C# example,2026-12-30T04:31:50Z,closed,true,2026-12-30T04:44:01Z,2026-12-30T04:44:01Z,https://github.com/appium/appium-mac2-driver/pull/491
+appium/appium-mac2-driver,492,docs: correct default ChromeDriver directory,2026-12-30T04:45:53Z,closed,true,2026-12-30T07:28:00Z,2026-12-30T07:28:00Z,https://github.com/appium/appium-mac2-driver/pull/492
 appium/appium-xcuitest-driver,2892,chore(deps-dev): remove unused mocha-junit-reporter,2026-06-28T13:34:59Z,closed,true,2026-06-29T08:02:33Z,2026-06-29T08:02:33Z,https://github.com/appium/appium-xcuitest-driver/pull/2892
 azu/promises-book,389,chore: 日本語ドキュメントの誤字脱字を修正,2026-10-20T12:38:48Z,closed,true,2026-10-26T23:53:12Z,2026-10-26T23:53:12Z,https://github.com/azu/promises-book/pull/389
 bcomnes/npm-run-all2,232,fix: update Node.js version requirements,2026-06-07T10:40:47Z,closed,true,2026-06-12T18:10:03Z,2026-06-12T18:10:03Z,https://github.com/bcomnes/npm-run-all2/pull/232
