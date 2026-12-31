@@ -9,6 +9,7 @@ appium,appium/appium-espresso-driver,2,2,0,false,,https://github.com/appium/appi
 appium,appium/appium-flutter-driver,1,1,0,false,,https://github.com/appium/appium-flutter-driver
 appium,appium/appium-mac2-driver,2,2,0,false,,https://github.com/appium/appium-mac2-driver
 appium,appium/appium-xcuitest-driver,2,2,0,false,,https://github.com/appium/appium-xcuitest-driver
+azu,azu/power-doctest,1,1,0,false,,https://github.com/azu/power-doctest
 azu,azu/promises-book,1,1,0,false,,https://github.com/azu/promises-book
 bcomnes,bcomnes/npm-run-all2,5,5,0,false,,https://github.com/bcomnes/npm-run-all2
 biomejs,biomejs/biome-vscode,1,1,0,false,,https://github.com/biomejs/biome-vscode
@@ -17,7 +18,7 @@ brianc,brianc/node-pg-copy-streams,1,1,0,false,,https://github.com/brianc/node-p
 brianc,brianc/node-postgres,7,7,0,false,,https://github.com/brianc/node-postgres
 db-migrate,db-migrate/node-db-migrate,1,0,1,false,,https://github.com/db-migrate/node-db-migrate
 DefinitelyTyped,DefinitelyTyped/DefinitelyTyped,2,2,0,false,,https://github.com/DefinitelyTyped/DefinitelyTyped
-digitaldemocracy2030,digitaldemocracy2030/idobata,1,1,0,false,,https://github.com/digitaldemocracy2030/idobata
+digitaldemocracy2030,digitaldemocracy2030/idobata,3,3,0,false,,https://github.com/digitaldemocracy2030/idobata
 digitaldemocracy2030,digitaldemocracy2030/kouchou-ai,2,2,0,false,,https://github.com/digitaldemocracy2030/kouchou-ai
 digitaldemocracy2030,digitaldemocracy2030/polimoney,1,1,0,false,,https://github.com/digitaldemocracy2030/polimoney
 digitaldemocracy2030,digitaldemocracy2030/website,3,3,0,false,,https://github.com/digitaldemocracy2030/website
@@ -40,7 +41,7 @@ open-cli-tools,open-cli-tools/concurrently,2,2,0,false,,https://github.com/open-
 pillarjs,pillarjs/iconv-lite,4,4,0,false,,https://github.com/pillarjs/iconv-lite
 redhat-developer,redhat-developer/vscode-yaml,4,4,0,false,,https://github.com/redhat-developer/vscode-yaml
 redhat-developer,redhat-developer/yaml-language-server,3,3,0,false,,https://github.com/redhat-developer/yaml-language-server
-secretlint,secretlint/secretlint,1,1,0,false,,https://github.com/secretlint/secretlint
+secretlint,secretlint/secretlint,3,3,0,false,,https://github.com/secretlint/secretlint
 SeleniumHQ,SeleniumHQ/seleniumhq.github.io,30,30,0,false,,https://github.com/SeleniumHQ/seleniumhq.github.io
 sidorares,sidorares/node-mysql2,7,7,0,false,,https://github.com/sidorares/node-mysql2
 SudoKillMe,SudoKillMe/vscode-extensions-open-in-browser,4,4,0,false,,https://github.com/SudoKillMe/vscode-extensions-open-in-browser
