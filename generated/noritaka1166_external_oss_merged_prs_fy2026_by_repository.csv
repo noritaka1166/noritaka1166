@@ -27,6 +27,7 @@ expressjs,expressjs/express,3,3,0,false,,https://github.com/expressjs/express
 expressjs,expressjs/multer,1,0,1,false,,https://github.com/expressjs/multer
 faker-js,faker-js/faker,1,1,0,false,,https://github.com/faker-js/faker
 honkit,honkit/honkit,1,1,0,false,,https://github.com/honkit/honkit
+instana,instana/nodejs,1,1,0,false,,https://github.com/instana/nodejs
 jest-community,jest-community/awesome-jest,1,1,0,false,,https://github.com/jest-community/awesome-jest
 jest-community,jest-community/eslint-plugin-jest,2,2,0,false,,https://github.com/jest-community/eslint-plugin-jest
 jest-community,jest-community/jest-extended,9,9,0,false,,https://github.com/jest-community/jest-extended
@@ -44,7 +45,7 @@ redhat-developer,redhat-developer/yaml-language-server,3,3,0,false,,https://gith
 secretlint,secretlint/secretlint,3,3,0,false,,https://github.com/secretlint/secretlint
 SeleniumHQ,SeleniumHQ/seleniumhq.github.io,30,30,0,false,,https://github.com/SeleniumHQ/seleniumhq.github.io
 sidorares,sidorares/node-mysql2,7,7,0,false,,https://github.com/sidorares/node-mysql2
-SudoKillMe,SudoKillMe/vscode-extensions-open-in-browser,4,4,0,false,,https://github.com/SudoKillMe/vscode-extensions-open-in-browser
+SudoKillMe,SudoKillMe/vscode-extensions-open-in-browser,6,6,0,false,,https://github.com/SudoKillMe/vscode-extensions-open-in-browser
 team-mirai,team-mirai/marumie,2,2,0,false,,https://github.com/team-mirai/marumie
 team-mirai,team-mirai/mirai-gikai,1,1,0,false,,https://github.com/team-mirai/mirai-gikai
 tonybaloney,tonybaloney/vscode-pets,1,1,0,false,,https://github.com/tonybaloney/vscode-pets
