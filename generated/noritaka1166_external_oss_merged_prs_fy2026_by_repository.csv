@@ -19,7 +19,7 @@ brianc,brianc/node-postgres,7,7,0,false,,https://github.com/brianc/node-postgres
 db-migrate,db-migrate/node-db-migrate,1,0,1,false,,https://github.com/db-migrate/node-db-migrate
 DefinitelyTyped,DefinitelyTyped/DefinitelyTyped,2,2,0,false,,https://github.com/DefinitelyTyped/DefinitelyTyped
 digitaldemocracy2030,digitaldemocracy2030/idobata,3,3,0,false,,https://github.com/digitaldemocracy2030/idobata
-digitaldemocracy2030,digitaldemocracy2030/kouchou-ai,2,2,0,false,,https://github.com/digitaldemocracy2030/kouchou-ai
+digitaldemocracy2030,digitaldemocracy2030/kouchou-ai,4,4,0,false,,https://github.com/digitaldemocracy2030/kouchou-ai
 digitaldemocracy2030,digitaldemocracy2030/polimoney,1,1,0,false,,https://github.com/digitaldemocracy2030/polimoney
 digitaldemocracy2030,digitaldemocracy2030/website,3,3,0,false,,https://github.com/digitaldemocracy2030/website
 dougle,dougle/aws-vpn-tab-close,1,0,1,false,,https://github.com/dougle/aws-vpn-tab-close
@@ -32,7 +32,8 @@ jest-community,jest-community/awesome-jest,1,1,0,false,,https://github.com/jest-
 jest-community,jest-community/eslint-plugin-jest,2,2,0,false,,https://github.com/jest-community/eslint-plugin-jest
 jest-community,jest-community/jest-extended,9,9,0,false,,https://github.com/jest-community/jest-extended
 jestjs,jestjs/jest,1,1,0,false,,https://github.com/jestjs/jest
-js-primer,js-primer/js-primer,3,3,0,false,,https://github.com/js-primer/js-primer
+js-primer,js-primer/js-primer,5,5,0,false,,https://github.com/js-primer/js-primer
+marp-team,marp-team/marp-vscode,1,1,0,false,,https://github.com/marp-team/marp-vscode
 meta,meta/lexical,1,1,0,false,,https://github.com/meta/lexical
 microsoft,microsoft/playwright.dev,1,1,0,false,,https://github.com/microsoft/playwright.dev
 microsoft,microsoft/vscode-eslint,1,0,1,false,,https://github.com/microsoft/vscode-eslint

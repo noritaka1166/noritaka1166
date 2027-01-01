@@ -54,6 +54,8 @@ digitaldemocracy2030/idobata,684,VS Code の非推奨な Biome 設定を更新,2
 digitaldemocracy2030/idobata,685,CI の checkout 後に認証情報を残さない,2026-12-30T16:04:53Z,closed,true,2026-12-30T17:17:41Z,2026-12-30T17:17:41Z,https://github.com/digitaldemocracy2030/idobata/pull/685
 digitaldemocracy2030/kouchou-ai,1348,chore: remove unused next-themes dependency from admin and public-viewer,2026-12-27T01:35:43Z,closed,true,2026-12-27T17:30:35Z,2026-12-27T17:30:35Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1348
 digitaldemocracy2030/kouchou-ai,1349,ci: trigger admin workflows when their own files change,2026-12-27T01:43:46Z,closed,true,2026-12-27T17:30:25Z,2026-12-27T17:30:25Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1349
+digitaldemocracy2030/kouchou-ai,1422,fix: update deprecated Biome VS Code setting,2026-12-30T15:49:22Z,closed,true,2027-01-01T04:40:40Z,2027-01-01T04:40:40Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1422
+digitaldemocracy2030/kouchou-ai,1423,ci: disable persisted checkout credentials,2026-12-30T15:56:30Z,closed,true,2027-01-01T04:40:34Z,2027-01-01T04:40:34Z,https://github.com/digitaldemocracy2030/kouchou-ai/pull/1423
 digitaldemocracy2030/polimoney,258,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:40:38Z,closed,true,2026-11-03T13:19:08Z,2026-11-03T13:19:08Z,https://github.com/digitaldemocracy2030/polimoney/pull/258
 digitaldemocracy2030/website,223,chore(ci): update GitHub Actions and pin to commit SHAs,2026-10-03T17:23:42Z,closed,true,2026-10-30T08:44:40Z,2026-10-30T08:44:41Z,https://github.com/digitaldemocracy2030/website/pull/223
 digitaldemocracy2030/website,250,fix: トップページの誤字とブロードリスニング本の発売時期の記載を修正,2026-12-26T14:34:09Z,closed,true,2026-12-27T16:11:16Z,2026-12-27T16:11:16Z,https://github.com/digitaldemocracy2030/website/pull/250
@@ -82,6 +84,9 @@ jestjs/jest,16472,docs: update Twitter links and branding to X,2026-09-28T12:34:
 js-primer/js-primer,1944,chore: remove unused custom favicon plugin,2026-12-29T19:58:17Z,closed,true,2026-12-31T09:26:06Z,2026-12-31T09:26:06Z,https://github.com/js-primer/js-primer/pull/1944
 js-primer/js-primer,1945,fix: correct async doctest example,2026-12-29T20:08:20Z,closed,true,2026-12-31T09:25:58Z,2026-12-31T09:25:58Z,https://github.com/js-primer/js-primer/pull/1945
 js-primer/js-primer,1946,docs: update testing instructions,2026-12-29T20:11:53Z,closed,true,2026-12-31T09:25:50Z,2026-12-31T09:25:50Z,https://github.com/js-primer/js-primer/pull/1946
+js-primer/js-primer,1951,docs: URLの「スキーマ」を「スキーム」に修正,2026-12-31T11:57:12Z,closed,true,2027-01-01T00:01:08Z,2027-01-01T00:01:08Z,https://github.com/js-primer/js-primer/pull/1951
+js-primer/js-primer,1952,docs: CONTRIBUTING.mdの誤字脱字を修正,2026-12-31T11:59:38Z,closed,true,2027-01-01T00:00:02Z,2027-01-01T00:00:02Z,https://github.com/js-primer/js-primer/pull/1952
+marp-team/marp-vscode,584,Clarify that local theme paths must be relative,2026-12-27T13:54:49Z,closed,true,2026-12-31T14:08:58Z,2026-12-31T14:08:58Z,https://github.com/marp-team/marp-vscode/pull/584
 meta/lexical,8693,[lexical] Chore: Remove unused tmp dependency,2026-06-13T15:24:28Z,closed,true,2026-06-13T15:52:35Z,2026-06-13T15:52:35Z,https://github.com/meta/lexical/pull/8693
 microsoft/playwright.dev,2060,docs: update Twitter links to X,2026-06-21T04:34:03Z,closed,true,2026-06-22T14:59:00Z,2026-06-22T14:59:00Z,https://github.com/microsoft/playwright.dev/pull/2060
 microsoft/vscode-eslint,2032,refactor: replace substr with slice & use startsWith and endsWith,2025-06-28T09:07:51Z,closed,true,2026-10-16T16:07:04Z,2026-10-16T16:07:04Z,https://github.com/microsoft/vscode-eslint/pull/2032
