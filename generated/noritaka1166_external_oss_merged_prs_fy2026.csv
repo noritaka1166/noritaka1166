@@ -100,6 +100,7 @@ pillarjs/iconv-lite,522,docs: fix Web Streams example by encoding strings before
 pillarjs/iconv-lite,523,docs: correct addBOM default value for UTF-16 and UTF-32 in JSDoc,2026-12-27T13:14:20Z,closed,true,2026-12-27T16:47:46Z,2026-12-27T16:47:46Z,https://github.com/pillarjs/iconv-lite/pull/523
 pillarjs/iconv-lite,524,docs: update React Native streaming guidance to reflect Web Streams support,2026-12-27T13:17:44Z,closed,true,2026-12-27T16:31:50Z,2026-12-27T16:31:50Z,https://github.com/pillarjs/iconv-lite/pull/524
 pillarjs/iconv-lite,525,docs: replace outdated backend interface example with links to the current definition,2026-12-27T13:23:45Z,closed,true,2026-12-27T16:46:04Z,2026-12-27T16:46:04Z,https://github.com/pillarjs/iconv-lite/pull/525
+receptron/graphai,1417,docs(cli): document all and injectValue options,2026-12-31T12:25:54Z,closed,true,2027-01-01T19:53:09Z,2027-01-01T19:53:09Z,https://github.com/receptron/graphai/pull/1417
 redhat-developer/vscode-yaml,1268,Fix typos in contributing guide,2026-07-12T15:13:14Z,closed,true,2026-07-14T19:00:35Z,2026-07-14T19:00:35Z,https://github.com/redhat-developer/vscode-yaml/pull/1268
 redhat-developer/vscode-yaml,1285,chore: remove unused @types/webpack dependency,2026-09-27T05:30:16Z,closed,true,2026-09-28T21:33:06Z,2026-09-28T21:33:06Z,https://github.com/redhat-developer/vscode-yaml/pull/1285
 redhat-developer/vscode-yaml,1286,chore: remove unused ts-node dependency,2026-09-29T11:02:21Z,closed,true,2026-10-01T17:38:00Z,2026-10-01T17:38:00Z,https://github.com/redhat-developer/vscode-yaml/pull/1286
