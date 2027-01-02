@@ -131,8 +131,8 @@ Small tools for everyday development and mobile testing.
 
 | Period | Merged PRs | Repositories | Owners |
 | :--- | ---: | ---: | ---: |
-| All time | **686** | 154 | 95 |
-| FY 2026 | **204** | 69 | 46 |
+| All time | **688** | 155 | 95 |
+| FY 2026 | **206** | 71 | 48 |
 | FY 2025 | **482** | 129 | 81 |
 
 <sub>Public repositories owned by others · FY starts April 1 (JST)</sub>
@@ -349,6 +349,7 @@ My contributions span mobile testing, JavaScript tooling, documentation, and dev
   - [action-board](https://github.com/team-mirai-volunteer/action-board/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **textlint**
   - [textlint](https://github.com/textlint/textlint/pulls?q=is%3Apr+author%3Anoritaka1166)
+  - [vscode-textlint](https://github.com/textlint/vscode-textlint/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **tj**
   - [commander.js](https://github.com/tj/commander.js/pulls?q=is%3Apr+author%3Anoritaka1166)
 - **tonybaloney**
